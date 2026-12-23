@@ -1,0 +1,394 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Business Slides — Layout Gallery</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f1f2f4;color:#111;font-family:Arial,'Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif}header{background:white;padding:32px 4vw 24px;border-bottom:1px solid #d3d6dc}h1{font-size:30px;margin:0 0 14px}header p{margin:8px 0;line-height:1.8;max-width:1000px}.controls{position:sticky;top:0;z-index:1;background:#fff;padding:16px 4vw;display:flex;gap:14px;flex-wrap:wrap;border-bottom:1px solid #d3d6dc;align-items:center}input,select,button{font:inherit;background:white;border:1px solid #b7bdc7;padding:10px 12px;border-radius:0}input{min-width:260px;flex:1}button{cursor:pointer}a{color:inherit}#count{font-size:14px;white-space:nowrap}.grid{max-width:1800px;margin:auto;padding:28px 4vw;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:26px}article{scroll-margin-top:100px;background:white;border:1px solid #d3d6dc;min-width:0}article[hidden]{display:none}.preview{display:block;border-top:1px solid #e4e7ed;border-bottom:1px solid #e4e7ed}.preview img{display:block;width:100%;height:auto}.caption{padding:18px 20px 0}.description{padding:0 20px 16px}.meta{font-size:12px;color:inherit}h2{font-size:19px;text-wrap:balance;line-height:1.5;margin:12px 0}h2 span{display:block;font-size:16px;font-weight:400;margin-top:6px}.description p{text-wrap:pretty}p{font-size:15px;line-height:1.8}summary{font-size:13px;cursor:pointer;text-decoration:underline}pre{max-height:300px;overflow:auto;font-size:12px;white-space:pre-wrap;word-break:break-word;background:#f1f2f4;padding:14px}.copy{font-size:12px}footer{padding:24px 4vw;font-size:13px;color:inherit}.empty{padding:30px;display:none}
+@media(max-width:620px){header{padding:20px 4vw 10px}h1{font-size:22px}.controls{gap:8px;padding:10px 4vw;position:static}input{min-width:0;flex:1 0 100%}select{font-size:14px;padding:8px}h2{font-size:18px}}
+</style><header><h1>Business Slides — レイアウト・チャート集</h1><p>77例から、伝えたい内容に合う図表を探せます。用途やキーワードで絞り込み、画像をクリックして原寸で確認してください。</p><p>依頼例：「G04を参考に、左に一覧、右に選んだ項目の詳細を置いてください」。数値は図の読み方を示すための例です。</p><p><a href="https://shunsukeaihara.github.io/business-slides-skill/business-slides.zip" download>スキルZIPをダウンロード</a> · PPTX変換用のdom-to-pptxは別途必要です。</p></header><div class="controls"><input id="search" type="search" placeholder="番号・用途・形式を検索" aria-label="検索"><select id="category" aria-label="用途"><option value="">すべての用途</option><option>表紙</option><option>比較・判断</option><option>構造・関係</option><option>工程・時間</option><option>データ・チャート</option><option>複合・分析構成</option><option>階層・判断・実行</option><option>カラム・入れ子</option><option>見出しの包含関係</option><option>図解・文章</option></select><select id="punch-filter" aria-label="パンチライン"><option value="">パンチライン：すべて</option><option value="yes">あり</option><option value="no">なし</option></select><select id="ratio" aria-label="画面比率"><option value="standard">13:9</option><option value="wide">16:9</option></select><span id="count"></span></div><main class="grid"><article id="G01" data-category="表紙" data-punch="cover" data-search="G01 主題と副題を表紙にまとめる 表紙 資料のタイトルと補足情報を、表紙に配置する。 表紙">
+  <div class="caption"><div class="meta">G01 · 表紙 · ワイド · 表紙</div>
+  <h2>主題と副題を表紙にまとめる<span>表紙</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-1" data-index="1" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-1.webp" alt="表紙の見本" width="520" height="360"></a>
+  <div class="description"><p>資料のタイトルと補足情報を、表紙に配置する。</p>
+  <details><summary>依頼文の例</summary><pre>G01の「表紙」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G02" data-category="比較・判断" data-punch="yes" data-search="G02 二つの対象を左右で見比べる 左右比較 二つの対象を左右に並べ、共通の観点で比較する。 比較・判断">
+  <div class="caption"><div class="meta">G02 · 比較・判断 · ワイド · パンチラインあり</div>
+  <h2>二つの対象を左右で見比べる<span>左右比較</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-2" data-index="2" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-2.webp" alt="左右比較の見本" width="520" height="360"></a>
+  <div class="description"><p>二つの対象を左右に並べ、共通の観点で比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G02の「左右比較」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G03" data-category="比較・判断" data-punch="no" data-search="G03 根拠から判断までを一行ずつたどる 行対応マトリクス 関連する情報を列に分け、同じ行で対応づける。 比較・判断">
+  <div class="caption"><div class="meta">G03 · 比較・判断 · ワイド · パンチラインなし</div>
+  <h2>根拠から判断までを一行ずつたどる<span>行対応マトリクス</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-3" data-index="3" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-3.webp" alt="行対応マトリクスの見本" width="520" height="360"></a>
+  <div class="description"><p>関連する情報を列に分け、同じ行で対応づける。</p>
+  <details><summary>依頼文の例</summary><pre>G03の「行対応マトリクス」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G04" data-category="構造・関係" data-punch="no" data-search="G04 一覧を残しながら一項目を詳しく見る 一覧＋詳細 全体の一覧を残し、選択した項目の詳細を隣に示す。 構造・関係">
+  <div class="caption"><div class="meta">G04 · 構造・関係 · ワイド · パンチラインなし</div>
+  <h2>一覧を残しながら一項目を詳しく見る<span>一覧＋詳細</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-4" data-index="4" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-4.webp" alt="一覧＋詳細の見本" width="520" height="360"></a>
+  <div class="description"><p>全体の一覧を残し、選択した項目の詳細を隣に示す。</p>
+  <details><summary>依頼文の例</summary><pre>G04の「一覧＋詳細」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G05" data-category="構造・関係" data-punch="no" data-search="G05 一つの数値を構成要因に分ける 要因分解ツリー 一つの値を構成する要因に分解し、各要因の説明を添える。 構造・関係">
+  <div class="caption"><div class="meta">G05 · 構造・関係 · ワイド · パンチラインなし</div>
+  <h2>一つの数値を構成要因に分ける<span>要因分解ツリー</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-5" data-index="5" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-5.webp" alt="要因分解ツリーの見本" width="520" height="360"></a>
+  <div class="description"><p>一つの値を構成する要因に分解し、各要因の説明を添える。</p>
+  <details><summary>依頼文の例</summary><pre>G05の「要因分解ツリー」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G06" data-category="工程・時間" data-punch="no" data-search="G06 段階ごとに残る数と除外条件を示す 段階絞り込み 対象が段階的に絞られる過程と、各段階の情報を示す。 工程・時間">
+  <div class="caption"><div class="meta">G06 · 工程・時間 · ワイド · パンチラインなし</div>
+  <h2>段階ごとに残る数と除外条件を示す<span>段階絞り込み</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-6" data-index="6" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-6.webp" alt="段階絞り込みの見本" width="520" height="360"></a>
+  <div class="description"><p>対象が段階的に絞られる過程と、各段階の情報を示す。</p>
+  <details><summary>依頼文の例</summary><pre>G06の「段階絞り込み」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G07" data-category="データ・チャート" data-punch="no" data-search="G07 前提が異なる場合の推移を比べる 条件別チャート比較 異なる条件のデータを、共通の尺度を持つチャートで比較する。 データ・チャート">
+  <div class="caption"><div class="meta">G07 · データ・チャート · ワイド · パンチラインなし</div>
+  <h2>前提が異なる場合の推移を比べる<span>条件別チャート比較</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-7" data-index="7" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-7.webp" alt="条件別チャート比較の見本" width="520" height="360"></a>
+  <div class="description"><p>異なる条件のデータを、共通の尺度を持つチャートで比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G07の「条件別チャート比較」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G08" data-category="比較・判断" data-punch="no" data-search="G08 共通の評価軸で複数の候補を比べる 評価マトリクス 複数の対象を共通の評価観点・尺度で比較する。 比較・判断">
+  <div class="caption"><div class="meta">G08 · 比較・判断 · ワイド · パンチラインなし</div>
+  <h2>共通の評価軸で複数の候補を比べる<span>評価マトリクス</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-8" data-index="8" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-8.webp" alt="評価マトリクスの見本" width="520" height="360"></a>
+  <div class="description"><p>複数の対象を共通の評価観点・尺度で比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G08の「評価マトリクス」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G09" data-category="構造・関係" data-punch="no" data-search="G09 繰り返す順序と戻り先を示す 循環フロー 要素間の循環や、前の要素へ戻る関係を示す。 構造・関係">
+  <div class="caption"><div class="meta">G09 · 構造・関係 · 標準幅 · パンチラインなし</div>
+  <h2>繰り返す順序と戻り先を示す<span>循環フロー</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-9" data-index="9" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-9.webp" alt="循環フローの見本" width="520" height="360"></a>
+  <div class="description"><p>要素間の循環や、前の要素へ戻る関係を示す。</p>
+  <details><summary>依頼文の例</summary><pre>G09の「循環フロー」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G10" data-category="比較・判断" data-punch="no" data-search="G10 対象ごとに該当する範囲を確認する 範囲マトリクス 対象と観点の組み合わせごとに、該当範囲や状態を整理する。 比較・判断">
+  <div class="caption"><div class="meta">G10 · 比較・判断 · ワイド · パンチラインなし</div>
+  <h2>対象ごとに該当する範囲を確認する<span>範囲マトリクス</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-10" data-index="10" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-10.webp" alt="範囲マトリクスの見本" width="520" height="360"></a>
+  <div class="description"><p>対象と観点の組み合わせごとに、該当範囲や状態を整理する。</p>
+  <details><summary>依頼文の例</summary><pre>G10の「範囲マトリクス」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G11" data-category="データ・チャート" data-punch="no" data-search="G11 代表値とばらつきを同時に比べる レンジチャート 各対象の区間と代表値を、共通の尺度で比較する。 データ・チャート">
+  <div class="caption"><div class="meta">G11 · データ・チャート · 標準幅 · パンチラインなし</div>
+  <h2>代表値とばらつきを同時に比べる<span>レンジチャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-11" data-index="11" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-11.webp" alt="レンジチャートの見本" width="520" height="360"></a>
+  <div class="description"><p>各対象の区間と代表値を、共通の尺度で比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G11の「レンジチャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G12" data-category="データ・チャート" data-punch="no" data-search="G12 基準値からの増減を左右に分ける 発散棒グラフ 共通の基準を挟んで、両方向の量や差を比較する。 データ・チャート">
+  <div class="caption"><div class="meta">G12 · データ・チャート · 標準幅 · パンチラインなし</div>
+  <h2>基準値からの増減を左右に分ける<span>発散棒グラフ</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-12" data-index="12" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-12.webp" alt="発散棒グラフの見本" width="520" height="360"></a>
+  <div class="description"><p>共通の基準を挟んで、両方向の量や差を比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G12の「発散棒グラフ」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G13" data-category="データ・チャート" data-punch="no" data-search="G13 全体の規模と内部の比率を比べる マリメッコチャート カテゴリの総量と、カテゴリ内の構成比を同時に示す。 データ・チャート">
+  <div class="caption"><div class="meta">G13 · データ・チャート · ワイド · パンチラインなし</div>
+  <h2>全体の規模と内部の比率を比べる<span>マリメッコチャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-13" data-index="13" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-13.webp" alt="マリメッコチャートの見本" width="520" height="360"></a>
+  <div class="description"><p>カテゴリの総量と、カテゴリ内の構成比を同時に示す。</p>
+  <details><summary>依頼文の例</summary><pre>G13の「マリメッコチャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G14" data-category="工程・時間" data-punch="no" data-search="G14 横に進む工程に複数の情報を対応させる 横型ステップ＋対応行 横に並ぶステップに対し、複数の観点を行で対応させる。 工程・時間">
+  <div class="caption"><div class="meta">G14 · 工程・時間 · ワイド · パンチラインなし</div>
+  <h2>横に進む工程に複数の情報を対応させる<span>横型ステップ＋対応行</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-14" data-index="14" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-14.webp" alt="横型ステップ＋対応行の見本" width="520" height="360"></a>
+  <div class="description"><p>横に並ぶステップに対し、複数の観点を行で対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G14の「横型ステップ＋対応行」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G15" data-category="工程・時間" data-punch="no" data-search="G15 時間軸上の節目と要点を示す マイルストーン 時間軸上の時点や節目を示す。期間の長さは帯で表す構成と区別する。 工程・時間">
+  <div class="caption"><div class="meta">G15 · 工程・時間 · ワイド · パンチラインなし</div>
+  <h2>時間軸上の節目と要点を示す<span>マイルストーン</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-15" data-index="15" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-15.webp" alt="マイルストーンの見本" width="520" height="360"></a>
+  <div class="description"><p>時間軸上の時点や節目を示す。期間の長さは帯で表す構成と区別する。</p>
+  <details><summary>依頼文の例</summary><pre>G15の「マイルストーン」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G16" data-category="工程・時間" data-punch="no" data-search="G16 複数の期間の重なりを確認する ガントチャート 共通の時間軸に対象ごとの期間を置き、重なりや前後関係を示す。 工程・時間">
+  <div class="caption"><div class="meta">G16 · 工程・時間 · ワイド · パンチラインなし</div>
+  <h2>複数の期間の重なりを確認する<span>ガントチャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-16" data-index="16" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-16.webp" alt="ガントチャートの見本" width="520" height="360"></a>
+  <div class="description"><p>共通の時間軸に対象ごとの期間を置き、重なりや前後関係を示す。</p>
+  <details><summary>依頼文の例</summary><pre>G16の「ガントチャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G17" data-category="工程・時間" data-punch="no" data-search="G17 共通の時間軸で役割分担を追う スイムレーン 共通の時間軸・段階軸に沿って、複数の区分をレーンで整理する。 工程・時間">
+  <div class="caption"><div class="meta">G17 · 工程・時間 · ワイド · パンチラインなし</div>
+  <h2>共通の時間軸で役割分担を追う<span>スイムレーン</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-17" data-index="17" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-17.webp" alt="スイムレーンの見本" width="520" height="360"></a>
+  <div class="description"><p>共通の時間軸・段階軸に沿って、複数の区分をレーンで整理する。</p>
+  <details><summary>依頼文の例</summary><pre>G17の「スイムレーン」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G18" data-category="比較・判断" data-punch="no" data-search="G18 変化の前後を同じ観点で比べる 前後比較 共通の観点で前後の内容や状態を比較する。 比較・判断">
+  <div class="caption"><div class="meta">G18 · 比較・判断 · ワイド · パンチラインなし</div>
+  <h2>変化の前後を同じ観点で比べる<span>前後比較</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-18" data-index="18" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-18.webp" alt="前後比較の見本" width="520" height="360"></a>
+  <div class="description"><p>共通の観点で前後の内容や状態を比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G18の「前後比較」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G19" data-category="構造・関係" data-punch="yes" data-search="G19 枝分かれした項目に詳細を添える 階層ツリー＋詳細 親子関係をツリーで示し、末端項目に対応する説明を並べる。 構造・関係">
+  <div class="caption"><div class="meta">G19 · 構造・関係 · ワイド · パンチラインあり</div>
+  <h2>枝分かれした項目に詳細を添える<span>階層ツリー＋詳細</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-19" data-index="19" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-19.webp" alt="階層ツリー＋詳細の見本" width="520" height="360"></a>
+  <div class="description"><p>親子関係をツリーで示し、末端項目に対応する説明を並べる。</p>
+  <details><summary>依頼文の例</summary><pre>G19の「階層ツリー＋詳細」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G20" data-category="構造・関係" data-punch="no" data-search="G20 上位と下位の所属をたどる 階層構造図 上位と下位の要素を結び、階層と所属を示す。 構造・関係">
+  <div class="caption"><div class="meta">G20 · 構造・関係 · 標準幅 · パンチラインなし</div>
+  <h2>上位と下位の所属をたどる<span>階層構造図</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-20" data-index="20" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-20.webp" alt="階層構造図の見本" width="520" height="360"></a>
+  <div class="description"><p>上位と下位の要素を結び、階層と所属を示す。</p>
+  <details><summary>依頼文の例</summary><pre>G20の「階層構造図」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G21" data-category="構造・関係" data-punch="no" data-search="G21 一つの中心と周辺のつながりを示す ハブ＆スポーク 中心の要素と周辺の要素との関係を示す。順序は表さない。 構造・関係">
+  <div class="caption"><div class="meta">G21 · 構造・関係 · 標準幅 · パンチラインなし</div>
+  <h2>一つの中心と周辺のつながりを示す<span>ハブ＆スポーク</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-21" data-index="21" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-21.webp" alt="ハブ＆スポークの見本" width="520" height="360"></a>
+  <div class="description"><p>中心の要素と周辺の要素との関係を示す。順序は表さない。</p>
+  <details><summary>依頼文の例</summary><pre>G21の「ハブ＆スポーク」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G22" data-category="構造・関係" data-punch="no" data-search="G22 層の上下関係と役割を整理する レイヤー構造 層を上下に並べ、それぞれの内容を対応させる。 構造・関係">
+  <div class="caption"><div class="meta">G22 · 構造・関係 · ワイド · パンチラインなし</div>
+  <h2>層の上下関係と役割を整理する<span>レイヤー構造</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-22" data-index="22" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-22.webp" alt="レイヤー構造の見本" width="520" height="360"></a>
+  <div class="description"><p>層を上下に並べ、それぞれの内容を対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G22の「レイヤー構造」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G23" data-category="比較・判断" data-punch="no" data-search="G23 条件で分かれる経路をたどる 条件分岐ツリー 条件によって分かれる経路と、その先の内容を示す。 比較・判断">
+  <div class="caption"><div class="meta">G23 · 比較・判断 · 標準幅 · パンチラインなし</div>
+  <h2>条件で分かれる経路をたどる<span>条件分岐ツリー</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-23" data-index="23" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-23.webp" alt="条件分岐ツリーの見本" width="520" height="360"></a>
+  <div class="description"><p>条件によって分かれる経路と、その先の内容を示す。</p>
+  <details><summary>依頼文の例</summary><pre>G23の「条件分岐ツリー」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G24" data-category="比較・判断" data-punch="no" data-search="G24 二つの軸で四つの領域に分ける 2軸マトリクス 二つの軸を組み合わせ、領域ごとの内容や位置づけを整理する。 比較・判断">
+  <div class="caption"><div class="meta">G24 · 比較・判断 · ワイド · パンチラインなし</div>
+  <h2>二つの軸で四つの領域に分ける<span>2軸マトリクス</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-24" data-index="24" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-24.webp" alt="2軸マトリクスの見本" width="520" height="360"></a>
+  <div class="description"><p>二つの軸を組み合わせ、領域ごとの内容や位置づけを整理する。</p>
+  <details><summary>依頼文の例</summary><pre>G24の「2軸マトリクス」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G25" data-category="データ・チャート" data-punch="no" data-search="G25 複数の項目の大小と順位を比べる 横棒グラフ 共通単位の量を、同じ原点から伸びる棒で比較する。 データ・チャート">
+  <div class="caption"><div class="meta">G25 · データ・チャート · 標準幅 · パンチラインなし</div>
+  <h2>複数の項目の大小と順位を比べる<span>横棒グラフ</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-25" data-index="25" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-25.webp" alt="横棒グラフの見本" width="520" height="360"></a>
+  <div class="description"><p>共通単位の量を、同じ原点から伸びる棒で比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G25の「横棒グラフ」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G26" data-category="データ・チャート" data-punch="no" data-search="G26 総量の異なる対象の構成比を比べる 100%積み上げ棒グラフ 全体を100%に揃え、対象ごとの内訳を比較する。総量の大小は表さない。 データ・チャート">
+  <div class="caption"><div class="meta">G26 · データ・チャート · ワイド · パンチラインなし</div>
+  <h2>総量の異なる対象の構成比を比べる<span>100%積み上げ棒グラフ</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-26" data-index="26" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-26.webp" alt="100%積み上げ棒グラフの見本" width="520" height="360"></a>
+  <div class="description"><p>全体を100%に揃え、対象ごとの内訳を比較する。総量の大小は表さない。</p>
+  <details><summary>依頼文の例</summary><pre>G26の「100%積み上げ棒グラフ」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G27" data-category="データ・チャート" data-punch="no" data-search="G27 複数系列の推移を追う 折れ線グラフ 連続する軸に沿った値の変化を、系列ごとに示す。 データ・チャート">
+  <div class="caption"><div class="meta">G27 · データ・チャート · ワイド · パンチラインなし</div>
+  <h2>複数系列の推移を追う<span>折れ線グラフ</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-27" data-index="27" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-27.webp" alt="折れ線グラフの見本" width="520" height="360"></a>
+  <div class="description"><p>連続する軸に沿った値の変化を、系列ごとに示す。</p>
+  <details><summary>依頼文の例</summary><pre>G27の「折れ線グラフ」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G28" data-category="データ・チャート" data-punch="no" data-search="G28 二つの量の関係と外れ値を見る 散布図 二つの数値変数の関係・分布・外れ値を示す。 データ・チャート">
+  <div class="caption"><div class="meta">G28 · データ・チャート · ワイド · パンチラインなし</div>
+  <h2>二つの量の関係と外れ値を見る<span>散布図</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-28" data-index="28" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-28.webp" alt="散布図の見本" width="520" height="360"></a>
+  <div class="description"><p>二つの数値変数の関係・分布・外れ値を示す。</p>
+  <details><summary>依頼文の例</summary><pre>G28の「散布図」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G29" data-category="データ・チャート" data-punch="no" data-search="G29 二時点の変化と順位の逆転を追う スロープチャート 二時点・二条件の値を結び、各対象の変化や差を比較する。 データ・チャート">
+  <div class="caption"><div class="meta">G29 · データ・チャート · 標準幅 · パンチラインなし</div>
+  <h2>二時点の変化と順位の逆転を追う<span>スロープチャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-29" data-index="29" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-29.webp" alt="スロープチャートの見本" width="520" height="360"></a>
+  <div class="description"><p>二時点・二条件の値を結び、各対象の変化や差を比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G29の「スロープチャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G30" data-category="データ・チャート" data-punch="no" data-search="G30 開始値と終了値の差を要因別に分ける ウォーターフォール 開始値に対する増減の内訳と、終了値の関係を示す。 データ・チャート">
+  <div class="caption"><div class="meta">G30 · データ・チャート · ワイド · パンチラインなし</div>
+  <h2>開始値と終了値の差を要因別に分ける<span>ウォーターフォール</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-30" data-index="30" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-30.webp" alt="ウォーターフォールの見本" width="520" height="360"></a>
+  <div class="description"><p>開始値に対する増減の内訳と、終了値の関係を示す。</p>
+  <details><summary>依頼文の例</summary><pre>G30の「ウォーターフォール」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G31" data-category="データ・チャート" data-punch="no" data-search="G31 上位項目が占める割合を確認する パレートチャート 項目別の量を降順に並べ、累積比率を重ねて示す。 データ・チャート">
+  <div class="caption"><div class="meta">G31 · データ・チャート · ワイド · パンチラインなし</div>
+  <h2>上位項目が占める割合を確認する<span>パレートチャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-31" data-index="31" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-31.webp" alt="パレートチャートの見本" width="520" height="360"></a>
+  <div class="description"><p>項目別の量を降順に並べ、累積比率を重ねて示す。</p>
+  <details><summary>依頼文の例</summary><pre>G31の「パレートチャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G32" data-category="データ・チャート" data-punch="no" data-search="G32 値の集中や偏りを行と列で捉える ヒートマップ 行と列の組み合わせごとの値を、共通尺度の色の濃淡で示す。 データ・チャート">
+  <div class="caption"><div class="meta">G32 · データ・チャート · ワイド · パンチラインなし</div>
+  <h2>値の集中や偏りを行と列で捉える<span>ヒートマップ</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-32" data-index="32" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-32.webp" alt="ヒートマップの見本" width="520" height="360"></a>
+  <div class="description"><p>行と列の組み合わせごとの値を、共通尺度の色の濃淡で示す。</p>
+  <details><summary>依頼文の例</summary><pre>G32の「ヒートマップ」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G33" data-category="複合・分析構成" data-punch="no" data-search="G33 起点から結果までのつながりを横に追う 列間対応マトリクス 複数列の要素を同じ行で結び、対応やつながりを示す。 複合・分析構成">
+  <div class="caption"><div class="meta">G33 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>起点から結果までのつながりを横に追う<span>列間対応マトリクス</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-33" data-index="33" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-33.webp" alt="列間対応マトリクスの見本" width="520" height="360"></a>
+  <div class="description"><p>複数列の要素を同じ行で結び、対応やつながりを示す。</p>
+  <details><summary>依頼文の例</summary><pre>G33の「列間対応マトリクス」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G34" data-category="複合・分析構成" data-punch="no" data-search="G34 双方向の流れを区別する 双方向関係図 要素間の双方向の関係を、向きとラベルで区別する。 複合・分析構成">
+  <div class="caption"><div class="meta">G34 · 複合・分析構成 · 標準幅 · パンチラインなし</div>
+  <h2>双方向の流れを区別する<span>双方向関係図</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-34" data-index="34" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-34.webp" alt="双方向関係図の見本" width="520" height="360"></a>
+  <div class="description"><p>要素間の双方向の関係を、向きとラベルで区別する。</p>
+  <details><summary>依頼文の例</summary><pre>G34の「双方向関係図」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G35" data-category="複合・分析構成" data-punch="no" data-search="G35 複数列に共通する要素をまとめる マトリクス＋共通項目 行・列で項目を整理し、複数の項目に共通する内容を横断する領域にまとめる。 複合・分析構成">
+  <div class="caption"><div class="meta">G35 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>複数列に共通する要素をまとめる<span>マトリクス＋共通項目</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-35" data-index="35" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-35.webp" alt="マトリクス＋共通項目の見本" width="520" height="360"></a>
+  <div class="description"><p>行・列で項目を整理し、複数の項目に共通する内容を横断する領域にまとめる。</p>
+  <details><summary>依頼文の例</summary><pre>G35の「マトリクス＋共通項目」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G36" data-category="複合・分析構成" data-punch="no" data-search="G36 段階ごとの違いを同じ観点で読む 段階別マトリクス 段階を列、比較する観点を行に置き、各段階の内容や違いを整理する。 複合・分析構成">
+  <div class="caption"><div class="meta">G36 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>段階ごとの違いを同じ観点で読む<span>段階別マトリクス</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-36" data-index="36" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-36.webp" alt="段階別マトリクスの見本" width="520" height="360"></a>
+  <div class="description"><p>段階を列、比較する観点を行に置き、各段階の内容や違いを整理する。</p>
+  <details><summary>依頼文の例</summary><pre>G36の「段階別マトリクス」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G37" data-category="複合・分析構成" data-punch="no" data-search="G37 階層ごとに説明を添える ピラミッド＋詳細 ピラミッドで階層構造を示し、各階層に対応する説明を並べる。 複合・分析構成">
+  <div class="caption"><div class="meta">G37 · 複合・分析構成 · 標準幅 · パンチラインなし</div>
+  <h2>階層ごとに説明を添える<span>ピラミッド＋詳細</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-37" data-index="37" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-37.webp" alt="ピラミッド＋詳細の見本" width="520" height="360"></a>
+  <div class="description"><p>ピラミッドで階層構造を示し、各階層に対応する説明を並べる。</p>
+  <details><summary>依頼文の例</summary><pre>G37の「ピラミッド＋詳細」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G38" data-category="複合・分析構成" data-punch="no" data-search="G38 二軸の位置に第三の量を重ねる バブルチャート 二つの数値変数を位置、第三の量を円の面積で示す。 複合・分析構成">
+  <div class="caption"><div class="meta">G38 · 複合・分析構成 · 標準幅 · パンチラインなし</div>
+  <h2>二軸の位置に第三の量を重ねる<span>バブルチャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-38" data-index="38" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-38.webp" alt="バブルチャートの見本" width="520" height="360"></a>
+  <div class="description"><p>二つの数値変数を位置、第三の量を円の面積で示す。</p>
+  <details><summary>依頼文の例</summary><pre>G38の「バブルチャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G39" data-category="複合・分析構成" data-punch="no" data-search="G39 二軸上で位置の変化を追う 位置変化チャート 二軸上の位置を結び、対象ごとの位置の違いや変化を示す。 複合・分析構成">
+  <div class="caption"><div class="meta">G39 · 複合・分析構成 · 標準幅 · パンチラインなし</div>
+  <h2>二軸上で位置の変化を追う<span>位置変化チャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-39" data-index="39" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-39.webp" alt="位置変化チャートの見本" width="520" height="360"></a>
+  <div class="description"><p>二軸上の位置を結び、対象ごとの位置の違いや変化を示す。</p>
+  <details><summary>依頼文の例</summary><pre>G39の「位置変化チャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G40" data-category="複合・分析構成" data-punch="no" data-search="G40 図上の位置と個別の解説を結び付ける 2軸配置＋詳細 二軸上の点や領域に対応する説明を、図の隣に示す。 複合・分析構成">
+  <div class="caption"><div class="meta">G40 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>図上の位置と個別の解説を結び付ける<span>2軸配置＋詳細</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-40" data-index="40" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-40.webp" alt="2軸配置＋詳細の見本" width="520" height="360"></a>
+  <div class="description"><p>二軸上の点や領域に対応する説明を、図の隣に示す。</p>
+  <details><summary>依頼文の例</summary><pre>G40の「2軸配置＋詳細」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G41" data-category="複合・分析構成" data-punch="no" data-search="G41 工程別の該当範囲と重点を示す 工程マトリクス 順序を持つ段階を列、共通の観点を行に置き、各段階の内容を整理する。 複合・分析構成">
+  <div class="caption"><div class="meta">G41 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>工程別の該当範囲と重点を示す<span>工程マトリクス</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-41" data-index="41" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-41.webp" alt="工程マトリクスの見本" width="520" height="360"></a>
+  <div class="description"><p>順序を持つ段階を列、共通の観点を行に置き、各段階の内容を整理する。</p>
+  <details><summary>依頼文の例</summary><pre>G41の「工程マトリクス」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G42" data-category="複合・分析構成" data-punch="no" data-search="G42 全体の一部分をさらに分ける 全体・内訳チャート 全体の一部を選び、その内訳を別の図で詳しく示す。 複合・分析構成">
+  <div class="caption"><div class="meta">G42 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>全体の一部分をさらに分ける<span>全体・内訳チャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-42" data-index="42" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-42.webp" alt="全体・内訳チャートの見本" width="520" height="360"></a>
+  <div class="description"><p>全体の一部を選び、その内訳を別の図で詳しく示す。</p>
+  <details><summary>依頼文の例</summary><pre>G42の「全体・内訳チャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G43" data-category="複合・分析構成" data-punch="no" data-search="G43 同じ尺度の小さな図を並べて比べる スモールマルチプル 共通の尺度と配置を持つ小さなチャートを並べ、複数対象を比較する。 複合・分析構成">
+  <div class="caption"><div class="meta">G43 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>同じ尺度の小さな図を並べて比べる<span>スモールマルチプル</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-43" data-index="43" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-43.webp" alt="スモールマルチプルの見本" width="520" height="360"></a>
+  <div class="description"><p>共通の尺度と配置を持つ小さなチャートを並べ、複数対象を比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G43の「スモールマルチプル」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G44" data-category="複合・分析構成" data-punch="no" data-search="G44 複数の条件と指標を縦横に比較する 条件×指標チャート 条件を列、指標を行に置き、複数のチャートを共通グリッドで比較する。 複合・分析構成">
+  <div class="caption"><div class="meta">G44 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>複数の条件と指標を縦横に比較する<span>条件×指標チャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-44" data-index="44" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-44.webp" alt="条件×指標チャートの見本" width="520" height="360"></a>
+  <div class="description"><p>条件を列、指標を行に置き、複数のチャートを共通グリッドで比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G44の「条件×指標チャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G45" data-category="複合・分析構成" data-punch="no" data-search="G45 変化の起きた時点に説明を添える 注釈付き折れ線グラフ 折れ線上の注目点と、その説明を識別子で対応づける。 複合・分析構成">
+  <div class="caption"><div class="meta">G45 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>変化の起きた時点に説明を添える<span>注釈付き折れ線グラフ</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-45" data-index="45" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-45.webp" alt="注釈付き折れ線グラフの見本" width="520" height="360"></a>
+  <div class="description"><p>折れ線上の注目点と、その説明を識別子で対応づける。</p>
+  <details><summary>依頼文の例</summary><pre>G45の「注釈付き折れ線グラフ」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G46" data-category="複合・分析構成" data-punch="no" data-search="G46 同じグループで二つの構成比を比べる 並列構成比チャート 複数の構成比チャートを、共通の行・列の観点で並べて比較する。 複合・分析構成">
+  <div class="caption"><div class="meta">G46 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>同じグループで二つの構成比を比べる<span>並列構成比チャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-46" data-index="46" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-46.webp" alt="並列構成比チャートの見本" width="520" height="360"></a>
+  <div class="description"><p>複数の構成比チャートを、共通の行・列の観点で並べて比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G46の「並列構成比チャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G47" data-category="複合・分析構成" data-punch="no" data-search="G47 比率とコメントを同じ行で読む 構成比チャート＋コメント 項目ごとの構成比と、それに対応する文章を同じ行に示す。 複合・分析構成">
+  <div class="caption"><div class="meta">G47 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>比率とコメントを同じ行で読む<span>構成比チャート＋コメント</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-47" data-index="47" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-47.webp" alt="構成比チャート＋コメントの見本" width="520" height="360"></a>
+  <div class="description"><p>項目ごとの構成比と、それに対応する文章を同じ行に示す。</p>
+  <details><summary>依頼文の例</summary><pre>G47の「構成比チャート＋コメント」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G48" data-category="複合・分析構成" data-punch="no" data-search="G48 項目を横断して二系列の強弱を見る 横断プロファイル 共通尺度の複数項目について、系列ごとの値を線で追って比較する。 複合・分析構成">
+  <div class="caption"><div class="meta">G48 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>項目を横断して二系列の強弱を見る<span>横断プロファイル</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-48" data-index="48" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-48.webp" alt="横断プロファイルの見本" width="520" height="360"></a>
+  <div class="description"><p>共通尺度の複数項目について、系列ごとの値を線で追って比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G48の「横断プロファイル」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G49" data-category="複合・分析構成" data-punch="no" data-search="G49 二つの値の差が大きい項目を探す ペアドットチャート 項目ごとに二つの値を点と接続線で示し、差を比較する。 複合・分析構成">
+  <div class="caption"><div class="meta">G49 · 複合・分析構成 · 標準幅 · パンチラインなし</div>
+  <h2>二つの値の差が大きい項目を探す<span>ペアドットチャート</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-49" data-index="49" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-49.webp" alt="ペアドットチャートの見本" width="520" height="360"></a>
+  <div class="description"><p>項目ごとに二つの値を点と接続線で示し、差を比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G49の「ペアドットチャート」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G50" data-category="複合・分析構成" data-punch="no" data-search="G50 対象の特徴を属性ごとに比べる 属性比較マトリクス 対象を列、属性を行に置き、共通の観点で特徴を比較する。 複合・分析構成">
+  <div class="caption"><div class="meta">G50 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>対象の特徴を属性ごとに比べる<span>属性比較マトリクス</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-50" data-index="50" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-50.webp" alt="属性比較マトリクスの見本" width="520" height="360"></a>
+  <div class="description"><p>対象を列、属性を行に置き、共通の観点で特徴を比較する。</p>
+  <details><summary>依頼文の例</summary><pre>G50の「属性比較マトリクス」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G51" data-category="複合・分析構成" data-punch="no" data-search="G51 一つの項目に複数の情報を対応させる 項目別対応マトリクス 一つの項目に関係する複数の情報を、同じ行の各列に対応させる。 複合・分析構成">
+  <div class="caption"><div class="meta">G51 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>一つの項目に複数の情報を対応させる<span>項目別対応マトリクス</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-51" data-index="51" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-51.webp" alt="項目別対応マトリクスの見本" width="520" height="360"></a>
+  <div class="description"><p>一つの項目に関係する複数の情報を、同じ行の各列に対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G51の「項目別対応マトリクス」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G52" data-category="複合・分析構成" data-punch="no" data-search="G52 並行する工程の依存関係をたどる 工程間依存フロー 共通の段階軸に置いた要素間の依存関係を、接続線で示す。 複合・分析構成">
+  <div class="caption"><div class="meta">G52 · 複合・分析構成 · ワイド · パンチラインなし</div>
+  <h2>並行する工程の依存関係をたどる<span>工程間依存フロー</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-52" data-index="52" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-52.webp" alt="工程間依存フローの見本" width="520" height="360"></a>
+  <div class="description"><p>共通の段階軸に置いた要素間の依存関係を、接続線で示す。</p>
+  <details><summary>依頼文の例</summary><pre>G52の「工程間依存フロー」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G53" data-category="階層・判断・実行" data-punch="yes" data-search="G53 複数の行に共通する内容を一度だけ示す 行グループ＋結合セル 行見出しをグループ化し、複数行に共通する内容を結合領域にまとめる。 階層・判断・実行">
+  <div class="caption"><div class="meta">G53 · 階層・判断・実行 · ワイド · パンチラインあり</div>
+  <h2>複数の行に共通する内容を一度だけ示す<span>行グループ＋結合セル</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-53" data-index="53" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-53.webp" alt="行グループ＋結合セルの見本" width="520" height="360"></a>
+  <div class="description"><p>行見出しをグループ化し、複数行に共通する内容を結合領域にまとめる。</p>
+  <details><summary>依頼文の例</summary><pre>G53の「行グループ＋結合セル」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G54" data-category="階層・判断・実行" data-punch="no" data-search="G54 複数の列を上位の見出しで束ねる 多段列見出し 親見出しで子列を束ね、列の包含関係を複数段で示す。 階層・判断・実行">
+  <div class="caption"><div class="meta">G54 · 階層・判断・実行 · ワイド · パンチラインなし</div>
+  <h2>複数の列を上位の見出しで束ねる<span>多段列見出し</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-54" data-index="54" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-54.webp" alt="多段列見出しの見本" width="520" height="360"></a>
+  <div class="description"><p>親見出しで子列を束ね、列の包含関係を複数段で示す。</p>
+  <details><summary>依頼文の例</summary><pre>G54の「多段列見出し」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G55" data-category="階層・判断・実行" data-punch="no" data-search="G55 縦に進む工程に複数の情報を添える 縦型ステップ＋対応列 縦に並ぶステップに対し、複数の観点を列で対応させる。 階層・判断・実行">
+  <div class="caption"><div class="meta">G55 · 階層・判断・実行 · ワイド · パンチラインなし</div>
+  <h2>縦に進む工程に複数の情報を添える<span>縦型ステップ＋対応列</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-55" data-index="55" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-55.webp" alt="縦型ステップ＋対応列の見本" width="520" height="360"></a>
+  <div class="description"><p>縦に並ぶステップに対し、複数の観点を列で対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G55の「縦型ステップ＋対応列」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G56" data-category="階層・判断・実行" data-punch="no" data-search="G56 分類の末端に詳細を対応させる 階層分類＋詳細 対象を階層的に分類し、末端の区分に対応する説明を並べる。 階層・判断・実行">
+  <div class="caption"><div class="meta">G56 · 階層・判断・実行 · ワイド · パンチラインなし</div>
+  <h2>分類の末端に詳細を対応させる<span>階層分類＋詳細</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-56" data-index="56" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-56.webp" alt="階層分類＋詳細の見本" width="520" height="360"></a>
+  <div class="description"><p>対象を階層的に分類し、末端の区分に対応する説明を並べる。</p>
+  <details><summary>依頼文の例</summary><pre>G56の「階層分類＋詳細」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G57" data-category="階層・判断・実行" data-punch="no" data-search="G57 複数の要点と根拠を順に読ませる 番号付きテキストブロック 番号・見出し・本文の組を縦に並べ、複数の項目を整理する。 階層・判断・実行">
+  <div class="caption"><div class="meta">G57 · 階層・判断・実行 · 標準幅 · パンチラインなし</div>
+  <h2>複数の要点と根拠を順に読ませる<span>番号付きテキストブロック</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-57" data-index="57" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-57.webp" alt="番号付きテキストブロックの見本" width="520" height="360"></a>
+  <div class="description"><p>番号・見出し・本文の組を縦に並べ、複数の項目を整理する。</p>
+  <details><summary>依頼文の例</summary><pre>G57の「番号付きテキストブロック」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G58" data-category="階層・判断・実行" data-punch="no" data-search="G58 中心となる説明に補足を添える 主列＋補助列 主となる情報を広い列に、関連する情報を狭い列に配置する。 階層・判断・実行">
+  <div class="caption"><div class="meta">G58 · 階層・判断・実行 · ワイド · パンチラインなし</div>
+  <h2>中心となる説明に補足を添える<span>主列＋補助列</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-58" data-index="58" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-58.webp" alt="主列＋補助列の見本" width="520" height="360"></a>
+  <div class="description"><p>主となる情報を広い列に、関連する情報を狭い列に配置する。</p>
+  <details><summary>依頼文の例</summary><pre>G58の「主列＋補助列」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G59" data-category="階層・判断・実行" data-punch="no" data-search="G59 構成比が変わった理由を区分別に示す 構成比変化＋詳細 二時点・二条件の構成比を比較し、区分ごとの説明を対応させる。 階層・判断・実行">
+  <div class="caption"><div class="meta">G59 · 階層・判断・実行 · ワイド · パンチラインなし</div>
+  <h2>構成比が変わった理由を区分別に示す<span>構成比変化＋詳細</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-59" data-index="59" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-59.webp" alt="構成比変化＋詳細の見本" width="520" height="360"></a>
+  <div class="description"><p>二時点・二条件の構成比を比較し、区分ごとの説明を対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G59の「構成比変化＋詳細」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G60" data-category="階層・判断・実行" data-punch="yes" data-search="G60 横に並ぶ工程で一つの観点を強調する 横型ステップ＋強調行 横に並ぶステップに複数の情報行を対応させ、特定の行を帯で区別する。 階層・判断・実行">
+  <div class="caption"><div class="meta">G60 · 階層・判断・実行 · ワイド · パンチラインあり</div>
+  <h2>横に並ぶ工程で一つの観点を強調する<span>横型ステップ＋強調行</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-60" data-index="60" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-60.webp" alt="横型ステップ＋強調行の見本" width="520" height="360"></a>
+  <div class="description"><p>横に並ぶステップに複数の情報行を対応させ、特定の行を帯で区別する。</p>
+  <details><summary>依頼文の例</summary><pre>G60の「横型ステップ＋強調行」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G61" data-category="カラム・入れ子" data-punch="no" data-search="G61 見出しの下に同じ観点の説明を並べる ボックスカラム 箱型の列見出しの下に内容を並べ、必要に応じて共通の行観点を設ける。 カラム・入れ子">
+  <div class="caption"><div class="meta">G61 · カラム・入れ子 · ワイド · パンチラインなし</div>
+  <h2>見出しの下に同じ観点の説明を並べる<span>ボックスカラム</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-61" data-index="61" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-61.webp" alt="ボックスカラムの見本" width="520" height="360"></a>
+  <div class="description"><p>箱型の列見出しの下に内容を並べ、必要に応じて共通の行観点を設ける。</p>
+  <details><summary>依頼文の例</summary><pre>G61の「ボックスカラム」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G62" data-category="カラム・入れ子" data-punch="no" data-search="G62 同格の概念を短いラベルで並べる 円見出しカラム 円形の見出しの下に説明を並べ、同格の要素を示す。円面積は量を表さない。 カラム・入れ子">
+  <div class="caption"><div class="meta">G62 · カラム・入れ子 · ワイド · パンチラインなし</div>
+  <h2>同格の概念を短いラベルで並べる<span>円見出しカラム</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-62" data-index="62" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-62.webp" alt="円見出しカラムの見本" width="520" height="360"></a>
+  <div class="description"><p>円形の見出しの下に説明を並べ、同格の要素を示す。円面積は量を表さない。</p>
+  <details><summary>依頼文の例</summary><pre>G62の「円見出しカラム」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G63" data-category="カラム・入れ子" data-punch="no" data-search="G63 親項目の下に複数の子項目を置く 入れ子ボックスカラム 親カラムの中に子項目を配置し、所属関係を示す。 カラム・入れ子">
+  <div class="caption"><div class="meta">G63 · カラム・入れ子 · ワイド · パンチラインなし</div>
+  <h2>親項目の下に複数の子項目を置く<span>入れ子ボックスカラム</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-63" data-index="63" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-63.webp" alt="入れ子ボックスカラムの見本" width="520" height="360"></a>
+  <div class="description"><p>親カラムの中に子項目を配置し、所属関係を示す。</p>
+  <details><summary>依頼文の例</summary><pre>G63の「入れ子ボックスカラム」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G64" data-category="カラム・入れ子" data-punch="no" data-search="G64 短いラベルを目印に説明を読み比べる ラベル付きカラム 各カラム内で短いラベルと説明を対応させ、同じ位置で読み比べる。 カラム・入れ子">
+  <div class="caption"><div class="meta">G64 · カラム・入れ子 · ワイド · パンチラインなし</div>
+  <h2>短いラベルを目印に説明を読み比べる<span>ラベル付きカラム</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-64" data-index="64" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-64.webp" alt="ラベル付きカラムの見本" width="520" height="360"></a>
+  <div class="description"><p>各カラム内で短いラベルと説明を対応させ、同じ位置で読み比べる。</p>
+  <details><summary>依頼文の例</summary><pre>G64の「ラベル付きカラム」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G65" data-category="カラム・入れ子" data-punch="no" data-search="G65 情報量の多い表で列の見出しを際立たせる 帯見出しテーブル 帯状の背景で列見出しを区別し、行・列の情報を整理する。 カラム・入れ子">
+  <div class="caption"><div class="meta">G65 · カラム・入れ子 · ワイド · パンチラインなし</div>
+  <h2>情報量の多い表で列の見出しを際立たせる<span>帯見出しテーブル</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-65" data-index="65" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-65.webp" alt="帯見出しテーブルの見本" width="520" height="360"></a>
+  <div class="description"><p>帯状の背景で列見出しを区別し、行・列の情報を整理する。</p>
+  <details><summary>依頼文の例</summary><pre>G65の「帯見出しテーブル」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G66" data-category="カラム・入れ子" data-punch="no" data-search="G66 長い説明を左から読みやすく並べる テキスト見出しテーブル 背景を付けない文字見出しと区切り線で、行・列の情報を整理する。 カラム・入れ子">
+  <div class="caption"><div class="meta">G66 · カラム・入れ子 · ワイド · パンチラインなし</div>
+  <h2>長い説明を左から読みやすく並べる<span>テキスト見出しテーブル</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-66" data-index="66" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-66.webp" alt="テキスト見出しテーブルの見本" width="520" height="360"></a>
+  <div class="description"><p>背景を付けない文字見出しと区切り線で、行・列の情報を整理する。</p>
+  <details><summary>依頼文の例</summary><pre>G66の「テキスト見出しテーブル」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G67" data-category="カラム・入れ子" data-punch="no" data-search="G67 行の識別を強めて複数の列を比較する 円見出し行マトリクス 円・楕円形の行見出しに複数の列を対応させる。見出しの面積は量を表さない。 カラム・入れ子">
+  <div class="caption"><div class="meta">G67 · カラム・入れ子 · ワイド · パンチラインなし</div>
+  <h2>行の識別を強めて複数の列を比較する<span>円見出し行マトリクス</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-67" data-index="67" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-67.webp" alt="円見出し行マトリクスの見本" width="520" height="360"></a>
+  <div class="description"><p>円・楕円形の行見出しに複数の列を対応させる。見出しの面積は量を表さない。</p>
+  <details><summary>依頼文の例</summary><pre>G67の「円見出し行マトリクス」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G68" data-category="見出しの包含関係" data-punch="no" data-search="G68 全体の要約から項目別の根拠をたどる 入れ子行見出し 親見出しから伸びる帯で子項目の所属範囲を示し、各見出しに本文を対応させる。 見出しの包含関係">
+  <div class="caption"><div class="meta">G68 · 見出しの包含関係 · ワイド · パンチラインなし</div>
+  <h2>全体の要約から項目別の根拠をたどる<span>入れ子行見出し</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-68" data-index="68" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-68.webp" alt="入れ子行見出しの見本" width="520" height="360"></a>
+  <div class="description"><p>親見出しから伸びる帯で子項目の所属範囲を示し、各見出しに本文を対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G68の「入れ子行見出し」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G69" data-category="見出しの包含関係" data-punch="no" data-search="G69 深さが異なる分類の末端を比較する 不均等階層分類 深さの異なる分類階層を並べ、末端の説明位置を揃える。 見出しの包含関係">
+  <div class="caption"><div class="meta">G69 · 見出しの包含関係 · ワイド · パンチラインなし</div>
+  <h2>深さが異なる分類の末端を比較する<span>不均等階層分類</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-69" data-index="69" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-69.webp" alt="不均等階層分類の見本" width="520" height="360"></a>
+  <div class="description"><p>深さの異なる分類階層を並べ、末端の説明位置を揃える。</p>
+  <details><summary>依頼文の例</summary><pre>G69の「不均等階層分類」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G70" data-category="階層・判断・実行" data-punch="yes" data-search="G70 説明の長い手順を順番に読ませる 番号付き縦型ステップ 番号と縦の接続線でステップの順序を示し、見出しと説明を対応させる。 階層・判断・実行">
+  <div class="caption"><div class="meta">G70 · 階層・判断・実行 · 標準幅 · パンチラインあり</div>
+  <h2>説明の長い手順を順番に読ませる<span>番号付き縦型ステップ</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-70" data-index="70" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-70.webp" alt="番号付き縦型ステップの見本" width="520" height="360"></a>
+  <div class="description"><p>番号と縦の接続線でステップの順序を示し、見出しと説明を対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G70の「番号付き縦型ステップ」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G71" data-category="階層・判断・実行" data-punch="yes" data-search="G71 略称・見出し・説明を縦に揃える 縦型矢羽・3列／上辺直線 上辺直線・下端三角の矢羽を縦に並べ、短いラベル・見出し・本文の3列で構成する。 階層・判断・実行">
+  <div class="caption"><div class="meta">G71 · 階層・判断・実行 · ワイド · パンチラインあり</div>
+  <h2>略称・見出し・説明を縦に揃える<span>縦型矢羽・3列／上辺直線</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-71" data-index="71" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-71.webp" alt="縦型矢羽・3列／上辺直線の見本" width="520" height="360"></a>
+  <div class="description"><p>上辺直線・下端三角の矢羽を縦に並べ、短いラベル・見出し・本文の3列で構成する。</p>
+  <details><summary>依頼文の例</summary><pre>G71の「縦型矢羽・3列／上辺直線」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G72" data-category="階層・判断・実行" data-punch="yes" data-search="G72 三列のまま前後のつながりを強調する 縦型矢羽・3列／切り込み 上辺に切り込みのある矢羽を縦に並べ、短いラベル・見出し・本文の3列で構成する。 階層・判断・実行">
+  <div class="caption"><div class="meta">G72 · 階層・判断・実行 · ワイド · パンチラインあり</div>
+  <h2>三列のまま前後のつながりを強調する<span>縦型矢羽・3列／切り込み</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-72" data-index="72" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-72.webp" alt="縦型矢羽・3列／切り込みの見本" width="520" height="360"></a>
+  <div class="description"><p>上辺に切り込みのある矢羽を縦に並べ、短いラベル・見出し・本文の3列で構成する。</p>
+  <details><summary>依頼文の例</summary><pre>G72の「縦型矢羽・3列／切り込み」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G73" data-category="階層・判断・実行" data-punch="yes" data-search="G73 工程名と説明を二列で対応させる 縦型矢羽・2列／上辺直線 上辺直線・下端三角の矢羽に見出しを入れ、本文と2列で対応させる。 階層・判断・実行">
+  <div class="caption"><div class="meta">G73 · 階層・判断・実行 · ワイド · パンチラインあり</div>
+  <h2>工程名と説明を二列で対応させる<span>縦型矢羽・2列／上辺直線</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-73" data-index="73" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-73.webp" alt="縦型矢羽・2列／上辺直線の見本" width="520" height="360"></a>
+  <div class="description"><p>上辺直線・下端三角の矢羽に見出しを入れ、本文と2列で対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G73の「縦型矢羽・2列／上辺直線」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G74" data-category="階層・判断・実行" data-punch="yes" data-search="G74 二列で工程の連続性を強調する 縦型矢羽・2列／切り込み 上辺に切り込みのある矢羽に見出しを入れ、本文と2列で対応させる。 階層・判断・実行">
+  <div class="caption"><div class="meta">G74 · 階層・判断・実行 · ワイド · パンチラインあり</div>
+  <h2>二列で工程の連続性を強調する<span>縦型矢羽・2列／切り込み</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-74" data-index="74" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-74.webp" alt="縦型矢羽・2列／切り込みの見本" width="520" height="360"></a>
+  <div class="description"><p>上辺に切り込みのある矢羽に見出しを入れ、本文と2列で対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G74の「縦型矢羽・2列／切り込み」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G75" data-category="図解・文章" data-punch="yes" data-search="G75 横長の図の下に要点を添える 図＋下部説明 広い図の直下にラベルと説明を置き、全体像と意味を対応させる。 図解・文章 画像 SVG 図解">
+  <div class="caption"><div class="meta">G75 · 図解・文章 · ワイド · パンチラインあり</div>
+  <h2>横長の図の下に要点を添える<span>図＋下部説明</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-75" data-index="75" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-75.webp" alt="図＋下部説明の見本" width="520" height="360"></a>
+  <div class="description"><p>広い図の直下にラベルと説明を置き、全体像と意味を対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G75の「図＋下部説明」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G76" data-category="図解・文章" data-punch="yes" data-search="G76 図を見ながら横の解説を読む 図＋側方説明 図と説明を左右に置き、注目点を文章で補う。 図解・文章 画像 SVG 図解">
+  <div class="caption"><div class="meta">G76 · 図解・文章 · ワイド · パンチラインあり</div>
+  <h2>図を見ながら横の解説を読む<span>図＋側方説明</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-76" data-index="76" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-76.webp" alt="図＋側方説明の見本" width="520" height="360"></a>
+  <div class="description"><p>図と説明を左右に置き、注目点を文章で補う。</p>
+  <details><summary>依頼文の例</summary><pre>G76の「図＋側方説明」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article><article id="G77" data-category="図解・文章" data-punch="yes" data-search="G77 全体図から一部分を詳しく見る 全体図＋部分展開 全体図で注目範囲を示し、拡大した詳細と対応させる。 図解・文章 画像 SVG 図解">
+  <div class="caption"><div class="meta">G77 · 図解・文章 · ワイド · パンチラインあり</div>
+  <h2>全体図から一部分を詳しく見る<span>全体図＋部分展開</span></h2></div>
+  <a class="preview" href="layout-forms.html#slide-77" data-index="77" target="_blank"><img loading="lazy" src="gallery-thumbs/standard-77.webp" alt="全体図＋部分展開の見本" width="520" height="360"></a>
+  <div class="description"><p>全体図で注目範囲を示し、拡大した詳細と対応させる。</p>
+  <details><summary>依頼文の例</summary><pre>G77の「全体図＋部分展開」を参考に、渡した骨子に合わせて図と文章の配置を設計してください。</pre><button class="copy" type="button">依頼文をコピー</button></details></div></article></main><p class="empty" id="empty">該当する見本がありません。検索語や用途を変更してください。</p><footer>各見本は情報の関係や配置を示しています。項目数や幅は内容に合わせて調整できます。</footer><script>
+const search=document.querySelector('#search'),category=document.querySelector('#category'),ratio=document.querySelector('#ratio'),punchFilter=document.querySelector('#punch-filter'),cards=[...document.querySelectorAll('article')];
+function update(){let count=0;for(const card of cards){const visible=(!punchFilter.value||card.dataset.punch===punchFilter.value)&&(!category.value||card.dataset.category===category.value)&&card.dataset.search.toLowerCase().includes(search.value.trim().toLowerCase());card.hidden=!visible;if(visible)count++;const link=card.querySelector('.preview'),img=link.querySelector('img'),n=link.dataset.index;if(n){link.href=(ratio.value==='wide'?'layout-forms-wide.html':'layout-forms.html')+'#slide-'+n;img.src='gallery-thumbs/'+ratio.value+'-'+n+'.webp';img.width=ratio.value==='wide'?640:520;img.height=360;}}document.querySelector('#count').textContent=count+' / '+cards.length+'件';document.querySelector('#empty').style.display=count?'none':'block';}
+punchFilter.addEventListener('change',update);search.addEventListener('input',update);category.addEventListener('change',update);ratio.addEventListener('change',update);update();
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const value=b.previousElementSibling.textContent;try{await navigator.clipboard.writeText(value);b.textContent='コピーしました';}catch{const range=document.createRange();range.selectNodeContents(b.previousElementSibling);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);b.textContent='選択しました。コピーしてください';}});
+</script></html>

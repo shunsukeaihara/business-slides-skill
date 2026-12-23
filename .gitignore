@@ -10,7 +10,7 @@ outputs/
 .env
 .env.*
 # Only the neutral master belongs in the public repository
-masters/*
-!masters/neutral/
-!masters/neutral/**
+**/masters/*
+!**/masters/neutral/
+!**/masters/neutral/**
 _site/

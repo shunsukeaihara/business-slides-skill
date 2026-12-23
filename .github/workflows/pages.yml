@@ -17,7 +17,9 @@ jobs:
         with:
           node-version: '22'
       - name: Build gallery index
-        run: node scripts/build_gallery.mjs --data assets/pattern-examples.json --out assets/gallery.html
+        run: |
+          node scripts/build_gallery.mjs --out skills/business-slides/assets/gallery.html
+          git diff --exit-code -- skills/business-slides/assets/gallery.html
       - name: Build public site
         run: node scripts/build_pages.mjs
       - name: Package installable skill ZIP

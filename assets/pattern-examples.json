@@ -1,20 +1,17 @@
 {
-  "title": "本文レイアウト・チャートの使い分け",
+  "title": "業務改善とデータ分析の例",
   "slides": [
     {
       "pattern": "cover",
-      "title": "本文レイアウト・チャート集",
-      "subtitle": "情報の関係から構成を選ぶ\nマスタと画面比率を切り替えて利用",
-      "category": "表紙",
-      "use": "資料のタイトルと補足情報を、マスタの表紙構成に配置する。",
+      "title": "業務改善の方針と実行計画",
+      "subtitle": "現状の課題と改善案の検討\n業務企画チーム",
       "contentWidth": "wide",
       "galleryId": "G01",
-      "showPunch": false,
-      "layoutName": "表紙"
+      "showPunch": false
     },
     {
       "pattern": "compare",
-      "title": "改善方針の比較",
+      "title": "既存の仕組みを活かす案と共通化する案",
       "columns": [
         {
           "label": "選択肢A",
@@ -35,17 +32,14 @@
           ]
         }
       ],
-      "category": "比較・判断",
-      "use": "二つの対象を左右に並べ、共通の観点で比較する。",
       "contentWidth": "wide",
       "galleryId": "G02",
       "showPunch": true,
-      "punch": "効果だけでなく、実行条件と残る制約を合わせて比較する。",
-      "layoutName": "左右比較"
+      "punch": "既存の仕組みなら早く着手でき、共通化すれば対応範囲を広げられる。"
     },
     {
       "pattern": "evidence",
-      "title": "根拠と判断を同じ行で対応させる",
+      "title": "処理時間・品質・引き継ぎの課題と対応策",
       "columns": [
         "観察された事実",
         "読み取り",
@@ -77,16 +71,13 @@
           ]
         }
       ],
-      "category": "比較・判断",
-      "use": "関連する情報を列に分け、同じ行で対応づける。",
       "contentWidth": "wide",
       "galleryId": "G03",
-      "showPunch": false,
-      "layoutName": "行対応マトリクス"
+      "showPunch": false
     },
     {
       "pattern": "focus",
-      "title": "全体の位置を保ちながら詳細を示す",
+      "title": "改善案の採用前に確認する条件",
       "items": [
         "背景の把握",
         "比較・検証",
@@ -108,16 +99,13 @@
           "body": "結論に至った理由と、まだ確認できていない点を区別して記録する。"
         }
       ],
-      "category": "構造・関係",
-      "use": "全体の一覧を残し、選択した項目の詳細を隣に示す。",
       "contentWidth": "wide",
       "galleryId": "G04",
-      "showPunch": false,
-      "layoutName": "一覧＋詳細"
+      "showPunch": false
     },
     {
       "pattern": "driver",
-      "title": "指標を構成する要因と前提を分ける",
+      "title": "利用件数の試算は120組で計600件",
       "total": "全体量\n600件",
       "operator": "×",
       "factors": [
@@ -131,16 +119,13 @@
         }
       ],
       "note": "数値は例示。120組 × 5回／組 ＝ 600件。",
-      "category": "構造・関係",
-      "use": "一つの値を構成する要因に分解し、各要因の説明を添える。",
       "contentWidth": "wide",
       "galleryId": "G05",
-      "showPunch": false,
-      "layoutName": "要因分解ツリー"
+      "showPunch": false
     },
     {
       "pattern": "funnel",
-      "title": "候補数と選別基準を段階ごとに示す",
+      "title": "候補120件のうち詳細確認を経て残るのは12件",
       "stages": [
         {
           "label": "候補を集める",
@@ -170,16 +155,13 @@
           "excluded": "追加確認により28件を除外する。"
         }
       ],
-      "category": "工程・時間",
-      "use": "対象が段階的に絞られる過程と、各段階の情報を示す。",
       "contentWidth": "wide",
       "galleryId": "G06",
-      "showPunch": false,
-      "layoutName": "段階絞り込み"
+      "showPunch": false
     },
     {
       "pattern": "scenario",
-      "title": "条件の違いと結果を共通の尺度で比べる",
+      "title": "対象範囲の広げ方による成果の違い",
       "scenarios": [
         {
           "label": "条件A",
@@ -216,16 +198,13 @@
         "3期"
       ],
       "note": "数量の例示。すべてのグラフは0〜100の共通尺度。",
-      "category": "データ・チャート",
-      "use": "異なる条件のデータを、共通の尺度を持つチャートで比較する。",
       "contentWidth": "wide",
       "galleryId": "G07",
-      "showPunch": false,
-      "layoutName": "条件別チャート比較"
+      "showPunch": false
     },
     {
       "pattern": "evaluation",
-      "title": "評価の尺度と根拠をセットで示す",
+      "title": "導入候補の評価結果と選定理由",
       "columns": [
         "重視度",
         "対象A",
@@ -262,16 +241,13 @@
         }
       ],
       "note": "点数は例示。3＝充足、2＝一部充足、1＝不足。未確認は点数化しない。",
-      "category": "比較・判断",
-      "use": "複数の対象を共通の評価観点・尺度で比較する。",
       "contentWidth": "wide",
       "galleryId": "G08",
-      "showPunch": false,
-      "layoutName": "評価マトリクス"
+      "showPunch": false
     },
     {
       "pattern": "cycle",
-      "title": "循環の各段階と関係を明らかにする",
+      "title": "試行と振り返りによる業務改善",
       "nodes": [
         "状況を把握する",
         "改善案を試す",
@@ -284,16 +260,13 @@
         "知見を\n反映する",
         "次の観察へ\n戻す"
       ],
-      "category": "構造・関係",
-      "use": "要素間の循環や、前の要素へ戻る関係を示す。",
       "contentWidth": "standard",
       "galleryId": "G09",
-      "showPunch": false,
-      "layoutName": "循環フロー"
+      "showPunch": false
     },
     {
       "pattern": "scope",
-      "title": "対応範囲と未確認の領域を区別する",
+      "title": "領域別の対応状況と未確認項目",
       "columns": [
         "領域A",
         "領域B",
@@ -325,16 +298,13 @@
           ]
         }
       ],
-      "category": "比較・判断",
-      "use": "対象と観点の組み合わせごとに、該当範囲や状態を整理する。",
       "contentWidth": "wide",
       "galleryId": "G10",
-      "showPunch": false,
-      "layoutName": "範囲マトリクス"
+      "showPunch": false
     },
     {
       "pattern": "range",
-      "title": "代表値とばらつきを一緒に比較する",
+      "title": "処理時間の中央値は対象Bで最も長い",
       "min": 0,
       "max": 100,
       "rows": [
@@ -364,16 +334,13 @@
         }
       ],
       "note": "値は例示。線＝観測範囲、点＝中央値。単位：分。",
-      "category": "データ・チャート",
-      "use": "各対象の区間と代表値を、共通の尺度で比較する。",
       "contentWidth": "standard",
       "galleryId": "G11",
-      "showPunch": false,
-      "layoutName": "レンジチャート"
+      "showPunch": false
     },
     {
       "pattern": "diverging",
-      "title": "基準からの増減を共通の原点で示す",
+      "title": "基準時点から対象Aは30件増、対象Dは30件減",
       "limit": 40,
       "rows": [
         {
@@ -394,16 +361,13 @@
         }
       ],
       "note": "値は例示。基準時点との差、単位：件。",
-      "category": "データ・チャート",
-      "use": "共通の基準を挟んで、両方向の量や差を比較する。",
       "contentWidth": "standard",
       "galleryId": "G12",
-      "showPunch": false,
-      "layoutName": "発散棒グラフ"
+      "showPunch": false
     },
     {
       "pattern": "mekko",
-      "title": "全体の規模と内訳を面積で読む",
+      "title": "領域別の件数と構成比",
       "groups": [
         {
           "label": "領域A",
@@ -449,16 +413,13 @@
         }
       ],
       "note": "値は例示。幅＝各領域の件数、縦の比率＝領域内の構成比。",
-      "category": "データ・チャート",
-      "use": "カテゴリの総量と、カテゴリ内の構成比を同時に示す。",
       "contentWidth": "wide",
       "galleryId": "G13",
-      "showPunch": false,
-      "layoutName": "マリメッコチャート"
+      "showPunch": false
     },
     {
       "pattern": "process",
-      "title": "作業と成果物を工程ごとに対応させる",
+      "title": "業務改善の進め方と各工程の成果物",
       "stages": [
         {
           "label": "状況把握",
@@ -485,16 +446,13 @@
           "result": "実行計画"
         }
       ],
-      "category": "工程・時間",
-      "use": "横に並ぶステップに対し、複数の観点を行で対応させる。",
       "contentWidth": "wide",
       "galleryId": "G14",
-      "showPunch": false,
-      "layoutName": "横型ステップ＋対応行"
+      "showPunch": false
     },
     {
       "pattern": "timeline",
-      "title": "節目とその時点で決まることを示す",
+      "title": "プロジェクトの日程と主な決定事項",
       "events": [
         {
           "date": "4月",
@@ -529,16 +487,13 @@
           ]
         }
       ],
-      "category": "工程・時間",
-      "use": "時間軸上の時点や節目を示す。期間の長さは帯で表す構成と区別する。",
       "contentWidth": "wide",
       "galleryId": "G15",
-      "showPunch": false,
-      "layoutName": "マイルストーン"
+      "showPunch": false
     },
     {
       "pattern": "gantt",
-      "title": "項目ごとの実施期間を同じ時間軸で見る",
+      "title": "年間の実施スケジュール",
       "periods": [
         "Q1",
         "Q2",
@@ -594,16 +549,13 @@
           ]
         }
       ],
-      "category": "工程・時間",
-      "use": "共通の時間軸に対象ごとの期間を置き、重なりや前後関係を示す。",
       "contentWidth": "wide",
       "galleryId": "G16",
-      "showPunch": false,
-      "layoutName": "ガントチャート"
+      "showPunch": false
     },
     {
       "pattern": "swimlane",
-      "title": "同じ工程に関わる役割を横断して確認する",
+      "title": "準備から実行までの役割分担",
       "periods": [
         "準備",
         "検証",
@@ -659,16 +611,13 @@
           ]
         }
       ],
-      "category": "工程・時間",
-      "use": "共通の時間軸・段階軸に沿って、複数の区分をレーンで整理する。",
       "contentWidth": "wide",
       "galleryId": "G17",
-      "showPunch": false,
-      "layoutName": "スイムレーン"
+      "showPunch": false
     },
     {
       "pattern": "beforeafter",
-      "title": "変わる点を同じ観点で対比する",
+      "title": "業務手順の標準化に向けた変更点",
       "columns": [
         "現在",
         "目指す状態"
@@ -696,16 +645,13 @@
           ]
         }
       ],
-      "category": "比較・判断",
-      "use": "共通の観点で前後の内容や状態を比較する。",
       "contentWidth": "wide",
       "galleryId": "G18",
-      "showPunch": false,
-      "layoutName": "前後比較"
+      "showPunch": false
     },
     {
       "pattern": "issue-tree",
-      "title": "論点の分解と検証",
+      "title": "処理の遅れにつながる三つの要因",
       "root": "遅れが生じる\n要因は何か",
       "branches": [
         {
@@ -730,17 +676,14 @@
           ]
         }
       ],
-      "category": "構造・関係",
-      "use": "親子関係をツリーで示し、末端項目に対応する説明を並べる。",
       "contentWidth": "wide",
       "galleryId": "G19",
       "showPunch": true,
-      "punch": "要因を分け、確認できる事実まで具体化する。",
-      "layoutName": "階層ツリー＋詳細"
+      "punch": "作業の集中、確認の停滞、情報の不足がどこで起きているかを調べる。"
     },
     {
       "pattern": "hierarchy",
-      "title": "全体方針と具体的な取り組みを階層で示す",
+      "title": "継続的な改善に向けた重点施策",
       "root": "継続的な改善を実現する",
       "groups": [
         {
@@ -765,16 +708,13 @@
           ]
         }
       ],
-      "category": "構造・関係",
-      "use": "上位と下位の要素を結び、階層と所属を示す。",
       "contentWidth": "standard",
       "galleryId": "G20",
-      "showPunch": false,
-      "layoutName": "階層構造図"
+      "showPunch": false
     },
     {
       "pattern": "hub",
-      "title": "中心となる機能と周囲の関係を示す",
+      "title": "共通の情報基盤が担う役割",
       "center": "共通の情報基盤",
       "nodes": [
         {
@@ -794,16 +734,13 @@
           "relation": "結果を反映する"
         }
       ],
-      "category": "構造・関係",
-      "use": "中心の要素と周辺の要素との関係を示す。順序は表さない。",
       "contentWidth": "standard",
       "galleryId": "G21",
-      "showPunch": false,
-      "layoutName": "ハブ＆スポーク"
+      "showPunch": false
     },
     {
       "pattern": "layers",
-      "title": "役割の異なる層を分けて全体像を示す",
+      "title": "業務運営を支える仕組み",
       "layers": [
         {
           "label": "目的・方針",
@@ -822,16 +759,13 @@
           "body": "実行に必要な情報と道具を整える。"
         }
       ],
-      "category": "構造・関係",
-      "use": "層を上下に並べ、それぞれの内容を対応させる。",
       "contentWidth": "wide",
       "galleryId": "G22",
-      "showPunch": false,
-      "layoutName": "レイヤー構造"
+      "showPunch": false
     },
     {
       "pattern": "decision",
-      "title": "条件によって異なる対応を分岐で示す",
+      "title": "共通条件の充足状況に応じた対応",
       "question": "共通の条件を\n満たしているか",
       "branches": [
         {
@@ -851,16 +785,13 @@
           ]
         }
       ],
-      "category": "比較・判断",
-      "use": "条件によって分かれる経路と、その先の内容を示す。",
       "contentWidth": "standard",
       "galleryId": "G23",
-      "showPunch": false,
-      "layoutName": "条件分岐ツリー"
+      "showPunch": false
     },
     {
       "pattern": "quadrant",
-      "title": "二つの観点で対応方針を整理する",
+      "title": "効果と実施のしやすさに基づく優先順位",
       "xLabel": "実施のしやすさ →",
       "yLabel": "効果\n高",
       "cells": [
@@ -881,16 +812,13 @@
           "body": "限られた範囲で\n結果を確かめる。"
         }
       ],
-      "category": "比較・判断",
-      "use": "二つの軸を組み合わせ、領域ごとの内容や位置づけを整理する。",
       "contentWidth": "wide",
       "galleryId": "G24",
-      "showPunch": false,
-      "layoutName": "2軸マトリクス"
+      "showPunch": false
     },
     {
       "pattern": "bars",
-      "title": "対象間の量の違いを長さで比較する",
+      "title": "受付件数は対象Aが82件で最多",
       "max": 100,
       "rows": [
         {
@@ -914,17 +842,14 @@
           "value": 18
         }
       ],
-      "note": "数値は例示。単位：件。棒の原点は0。",
-      "category": "データ・チャート",
-      "use": "共通単位の量を、同じ原点から伸びる棒で比較する。",
+      "note": "数値は例示。単位：件。",
       "contentWidth": "standard",
       "galleryId": "G25",
-      "showPunch": false,
-      "layoutName": "横棒グラフ"
+      "showPunch": false
     },
     {
       "pattern": "stacked",
-      "title": "総量を揃えて内訳の違いを比較する",
+      "title": "区分1の割合は対象Cで最大の60%",
       "series": [
         "区分1",
         "区分2",
@@ -965,16 +890,13 @@
         }
       ],
       "note": "数値は例示。各行の合計は100%。総量の大小は表さない。",
-      "category": "データ・チャート",
-      "use": "全体を100%に揃え、対象ごとの内訳を比較する。総量の大小は表さない。",
       "contentWidth": "wide",
       "galleryId": "G26",
-      "showPunch": false,
-      "layoutName": "100%積み上げ棒グラフ"
+      "showPunch": false
     },
     {
       "pattern": "line-chart",
-      "title": "複数系列の変化を同じ尺度で追う",
+      "title": "5期の件数は対象Aが85件、対象Bが60件",
       "max": 100,
       "periods": [
         "1期",
@@ -1006,16 +928,13 @@
         }
       ],
       "note": "数値は例示。単位：件。同じ期間・同じ集計方法で比較。",
-      "category": "データ・チャート",
-      "use": "連続する軸に沿った値の変化を、系列ごとに示す。",
       "contentWidth": "wide",
       "galleryId": "G27",
-      "showPunch": false,
-      "layoutName": "折れ線グラフ"
+      "showPunch": false
     },
     {
       "pattern": "scatter",
-      "title": "二つの量の関係と例外を確認する",
+      "title": "作業量と所要時間の関係",
       "max": 100,
       "xMax": 100,
       "xLabel": "作業量（件）",
@@ -1053,16 +972,13 @@
         }
       ],
       "note": "数値は例示。相関だけで因果関係を判断しない。",
-      "category": "データ・チャート",
-      "use": "二つの数値変数の関係・分布・外れ値を示す。",
       "contentWidth": "wide",
       "galleryId": "G28",
-      "showPunch": false,
-      "layoutName": "散布図"
+      "showPunch": false
     },
     {
       "pattern": "slope",
-      "title": "二時点の変化と順位の入れ替わりを見る",
+      "title": "変更後は対象Bの件数が対象Aを上回る",
       "max": 120,
       "periods": [
         "変更前",
@@ -1092,16 +1008,13 @@
         }
       ],
       "note": "数値は例示。単位：件。両時点で同じ尺度を使用。",
-      "category": "データ・チャート",
-      "use": "二時点・二条件の値を結び、各対象の変化や差を比較する。",
       "contentWidth": "standard",
       "galleryId": "G29",
-      "showPunch": false,
-      "layoutName": "スロープチャート"
+      "showPunch": false
     },
     {
       "pattern": "waterfall",
-      "title": "開始値から終了値への増減要因を示す",
+      "title": "要因AとCの増加で全体は差し引き30件増",
       "max": 160,
       "values": [
         {
@@ -1128,16 +1041,13 @@
         }
       ],
       "note": "数値は例示。100 ＋ 35 − 20 ＋ 15 ＝ 130。単位：件。",
-      "category": "データ・チャート",
-      "use": "開始値に対する増減の内訳と、終了値の関係を示す。",
       "contentWidth": "wide",
       "galleryId": "G30",
-      "showPunch": false,
-      "layoutName": "ウォーターフォール"
+      "showPunch": false
     },
     {
       "pattern": "pareto",
-      "title": "量の大きい項目と累積比率を確認する",
+      "title": "分類AとBで全体の65%を占める",
       "max": 50,
       "rows": [
         {
@@ -1162,16 +1072,13 @@
         }
       ],
       "note": "数値は例示。棒＝件数、折れ線＝累積比率。",
-      "category": "データ・チャート",
-      "use": "項目別の量を降順に並べ、累積比率を重ねて示す。",
       "contentWidth": "wide",
       "galleryId": "G31",
-      "showPunch": false,
-      "layoutName": "パレートチャート"
+      "showPunch": false
     },
     {
       "pattern": "heatmap",
-      "title": "複数の観点にまたがる強弱を一覧する",
+      "title": "対象ごとに異なる重点評価項目",
       "columns": [
         "観点1",
         "観点2",
@@ -1216,17 +1123,14 @@
           ]
         }
       ],
-      "note": "値は例示。0＝該当なし、1＝低、2＝中、3＝高。濃淡と数値を併記。",
-      "category": "データ・チャート",
-      "use": "行と列の組み合わせごとの値を、共通尺度の色の濃淡で示す。",
+      "note": "値は例示。0＝該当なし、1＝低、2＝中、3＝高。",
       "contentWidth": "wide",
       "galleryId": "G32",
-      "showPunch": false,
-      "layoutName": "ヒートマップ"
+      "showPunch": false
     },
     {
       "pattern": "strategy-map",
-      "title": "環境変化・対応・期待する成果をつなげる",
+      "title": "業務環境の変化に応じた対応と期待効果",
       "columns": [
         "環境・課題",
         "対応方針",
@@ -1250,15 +1154,12 @@
         }
       ],
       "galleryId": "G33",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "複数列の要素を同じ行で結び、対応やつながりを示す。",
-      "showPunch": false,
-      "layoutName": "列間対応マトリクス"
+      "showPunch": false
     },
     {
       "pattern": "exchange",
-      "title": "提供するものと受け取るものを分けて示す",
+      "title": "共通サービスを介した情報と価値の流れ",
       "actors": [
         "提供者",
         "共通サービス",
@@ -1275,15 +1176,12 @@
         }
       ],
       "galleryId": "G34",
-      "category": "複合・分析構成",
       "contentWidth": "standard",
-      "use": "要素間の双方向の関係を、向きとラベルで区別する。",
-      "showPunch": false,
-      "layoutName": "双方向関係図"
+      "showPunch": false
     },
     {
       "pattern": "operating-model",
-      "title": "各機能の役割と横断する基盤を整理する",
+      "title": "業務の各機能と共通基盤",
       "columns": [
         "方針を決める",
         "実行する",
@@ -1317,15 +1215,12 @@
       ],
       "foundation": "共通の情報定義・アクセス管理・更新ルール",
       "galleryId": "G35",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "行・列で項目を整理し、複数の項目に共通する内容を横断する領域にまとめる。",
-      "showPunch": false,
-      "layoutName": "マトリクス＋共通項目"
+      "showPunch": false
     },
     {
       "pattern": "maturity",
-      "title": "現在地・目標・次の段階への条件を示す",
+      "title": "個別対応からの移行計画",
       "current": 0,
       "target": 2,
       "stages": [
@@ -1358,15 +1253,12 @@
         }
       ],
       "galleryId": "G36",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "段階を列、比較する観点を行に置き、各段階の内容や違いを整理する。",
-      "showPunch": false,
-      "layoutName": "段階別マトリクス"
+      "showPunch": false
     },
     {
       "pattern": "pyramid-detail",
-      "title": "上位の目的と実行を支える要素を対応させる",
+      "title": "方針を実行に移すための条件",
       "levels": [
         {
           "label": "目的",
@@ -1385,15 +1277,12 @@
         }
       ],
       "galleryId": "G37",
-      "category": "複合・分析構成",
       "contentWidth": "standard",
-      "use": "ピラミッドで階層構造を示し、各階層に対応する説明を並べる。",
-      "showPunch": false,
-      "layoutName": "ピラミッド＋詳細"
+      "showPunch": false
     },
     {
       "pattern": "portfolio-bubbles",
-      "title": "位置・規模・分布を同時に比較する",
+      "title": "施策の実現性・期待効果と対象規模",
       "xLabel": "実現性 →",
       "yLabel": "期待効果 ↑",
       "points": [
@@ -1424,15 +1313,12 @@
       ],
       "note": "例示。円の面積＝対象規模、座標＝共通尺度による評価。",
       "galleryId": "G38",
-      "category": "複合・分析構成",
       "contentWidth": "standard",
-      "use": "二つの数値変数を位置、第三の量を円の面積で示す。",
-      "showPunch": false,
-      "layoutName": "バブルチャート"
+      "showPunch": false
     },
     {
       "pattern": "portfolio-moves",
-      "title": "現在位置から目指す位置への変化を示す",
+      "title": "対応範囲と成熟度の目標",
       "xLabel": "対応範囲 →",
       "yLabel": "成熟度 ↑",
       "points": [
@@ -1466,15 +1352,12 @@
       ],
       "note": "例示。移動線は目標への方向を示し、実績の推移ではない。",
       "galleryId": "G39",
-      "category": "複合・分析構成",
       "contentWidth": "standard",
-      "use": "二軸上の位置を結び、対象ごとの位置の違いや変化を示す。",
-      "showPunch": false,
-      "layoutName": "位置変化チャート"
+      "showPunch": false
     },
     {
       "pattern": "portfolio-actions",
-      "title": "対象の位置づけから対応方針へつなげる",
+      "title": "実現性と期待効果に応じた施策の進め方",
       "xLabel": "実現性 →",
       "yLabel": "期待効果 ↑",
       "groups": [
@@ -1501,15 +1384,12 @@
         }
       ],
       "galleryId": "G40",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "二軸上の点や領域に対応する説明を、図の隣に示す。",
-      "showPunch": false,
-      "layoutName": "2軸配置＋詳細"
+      "showPunch": false
     },
     {
       "pattern": "valuechain",
-      "title": "工程全体に対する対応範囲と重点を示す",
+      "title": "情報の収集から共有までの重点改善領域",
       "stages": [
         "収集",
         "整理",
@@ -1547,15 +1427,12 @@
       ],
       "note": "例示。「重点」は改善対象であり、量の大小を意味しない。",
       "galleryId": "G41",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "順序を持つ段階を列、共通の観点を行に置き、各段階の内容を整理する。",
-      "showPunch": false,
-      "layoutName": "工程マトリクス"
+      "showPunch": false
     },
     {
       "pattern": "part-whole",
-      "title": "全体の中の対象と、その内訳を区別する",
+      "title": "全体の60%を占める区分Bの内訳",
       "wholeLabel": "全体の構成",
       "partLabel": "区分Bの内訳",
       "selected": 1,
@@ -1585,15 +1462,12 @@
       ],
       "note": "例示。右図の100%は区分Bを分母とする。全体の比率とは異なる。",
       "galleryId": "G42",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "全体の一部を選び、その内訳を別の図で詳しく示す。",
-      "showPunch": false,
-      "layoutName": "全体・内訳チャート"
+      "showPunch": false
     },
     {
       "pattern": "small-multiples",
-      "title": "対象と指標を揃えて複数の変化を比較する",
+      "title": "対象Aの稼働率は3期に対象Bを上回る",
       "columns": [
         "対象A",
         "対象B"
@@ -1638,15 +1512,12 @@
       ],
       "note": "例示。数量：件、稼働率：%。同じ行の尺度・期間を統一。",
       "galleryId": "G43",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "共通の尺度と配置を持つ小さなチャートを並べ、複数対象を比較する。",
-      "showPunch": false,
-      "layoutName": "スモールマルチプル"
+      "showPunch": false
     },
     {
       "pattern": "scenario-metrics",
-      "title": "前提別の結果を複数の指標で確かめる",
+      "title": "展開速度による成果量と必要工数の違い",
       "scenarios": [
         "対象を絞る",
         "段階的に広げる",
@@ -1703,15 +1574,12 @@
       ],
       "note": "数値は仮定による例示。予測値・実績値ではない。",
       "galleryId": "G44",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "条件を列、指標を行に置き、複数のチャートを共通グリッドで比較する。",
-      "showPunch": false,
-      "layoutName": "条件×指標チャート"
+      "showPunch": false
     },
     {
       "pattern": "annotated-trend",
-      "title": "変化の特徴と、その解釈を対応づける",
+      "title": "6期の件数は期間中最多の85件",
       "max": 100,
       "periods": [
         "1期",
@@ -1748,22 +1616,19 @@
       ],
       "note": "数量の例示（件）。解釈は仮説であり、因果を断定しない。",
       "galleryId": "G45",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "折れ線上の注目点と、その説明を識別子で対応づける。",
-      "showPunch": false,
-      "layoutName": "注釈付き折れ線グラフ"
+      "showPunch": false
     },
     {
       "pattern": "survey-grid",
-      "title": "同じ属性に対する二つの回答傾向を比べる",
+      "title": "回答者の属性別に見た利用状況と今後の意向",
       "columns": [
         "現在の利用状況",
         "今後の利用意向"
       ],
       "rows": [
         {
-          "label": "グループA",
+          "label": "A群",
           "values": [
             [
               45,
@@ -1778,7 +1643,7 @@
           ]
         },
         {
-          "label": "グループB",
+          "label": "B群",
           "values": [
             [
               30,
@@ -1793,7 +1658,7 @@
           ]
         },
         {
-          "label": "グループC",
+          "label": "C群",
           "values": [
             [
               20,
@@ -1813,17 +1678,14 @@
         "中立",
         "否定"
       ],
-      "note": "例示。各行の母数は100件。回答カテゴリーと質問文は実調査で明示。",
+      "note": "例示。各グループの回答数は100件。",
       "galleryId": "G46",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "複数の構成比チャートを、共通の行・列の観点で並べて比較する。",
-      "showPunch": false,
-      "layoutName": "並列構成比チャート"
+      "showPunch": false
     },
     {
       "pattern": "chart-quotes",
-      "title": "回答の量と、背景にある声を対応させる",
+      "title": "利用者の評価とその理由",
       "max": 40,
       "rows": [
         {
@@ -1847,15 +1709,12 @@
       ],
       "note": "例示。左＝否定、右＝肯定、単位：%。コメントも説明用の創作文。",
       "galleryId": "G47",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "項目ごとの構成比と、それに対応する文章を同じ行に示す。",
-      "showPunch": false,
-      "layoutName": "構成比チャート＋コメント"
+      "showPunch": false
     },
     {
       "pattern": "benchmark-profile",
-      "title": "評価の強弱を同じ尺度で横断的に比べる",
+      "title": "対象Aと比較対象の強みと課題",
       "series": [
         "対象A",
         "比較対象"
@@ -1892,15 +1751,12 @@
       ],
       "note": "例示。1＝低、5＝高。線は同じ系列を追う補助で、連続量ではない。",
       "galleryId": "G48",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "共通尺度の複数項目について、系列ごとの値を線で追って比較する。",
-      "showPunch": false,
-      "layoutName": "横断プロファイル"
+      "showPunch": false
     },
     {
       "pattern": "paired-dots",
-      "title": "二群の差を項目ごとに比較する",
+      "title": "項目3で最大の40ポイント差",
       "max": 100,
       "series": [
         "比較対象",
@@ -1938,15 +1794,12 @@
       ],
       "note": "例示。値：%、右端：差（ポイント）。各点は同じ定義の割合。",
       "galleryId": "G49",
-      "category": "複合・分析構成",
       "contentWidth": "standard",
-      "use": "項目ごとに二つの値を点と接続線で示し、差を比較する。",
-      "showPunch": false,
-      "layoutName": "ペアドットチャート"
+      "showPunch": false
     },
     {
       "pattern": "segment-profiles",
-      "title": "対象群の特徴から異なる対応を導く",
+      "title": "利用頻度に応じた支援策",
       "fields": [
         {
           "label": "特徴",
@@ -1989,15 +1842,12 @@
         }
       ],
       "galleryId": "G50",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "対象を列、属性を行に置き、共通の観点で特徴を比較する。",
-      "showPunch": false,
-      "layoutName": "属性比較マトリクス"
+      "showPunch": false
     },
     {
       "pattern": "workplan-deliverables",
-      "title": "論点ごとに作業・検証方法・成果物を定める",
+      "title": "業務改善に向けた調査計画",
       "columns": [
         "行う作業",
         "確かめ方",
@@ -2033,15 +1883,12 @@
         }
       ],
       "galleryId": "G51",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "一つの項目に関係する複数の情報を、同じ行の各列に対応させる。",
-      "showPunch": false,
-      "layoutName": "項目別対応マトリクス"
+      "showPunch": false
     },
     {
       "pattern": "dependency-map",
-      "title": "複数の取り組みと受け渡しの関係を示す",
+      "title": "検証から展開までの領域間の連携",
       "stages": [
         "準備",
         "検証",
@@ -2096,15 +1943,12 @@
         }
       ],
       "galleryId": "G52",
-      "category": "複合・分析構成",
       "contentWidth": "wide",
-      "use": "共通の段階軸に置いた要素間の依存関係を、接続線で示す。",
-      "showPunch": false,
-      "layoutName": "工程間依存フロー"
+      "showPunch": false
     },
     {
       "pattern": "grouped-rows",
-      "title": "課題と対応方針の整理",
+      "title": "顧客対応と社内業務の改善方針",
       "columns": [
         "領域",
         "対象",
@@ -2159,16 +2003,13 @@
         }
       ],
       "galleryId": "G53",
-      "category": "階層・判断・実行",
       "contentWidth": "wide",
-      "use": "行見出しをグループ化し、複数行に共通する内容を結合領域にまとめる。",
       "showPunch": true,
-      "punch": "共通する課題を束ね、重複する対応を減らす。",
-      "layoutName": "行グループ＋結合セル"
+      "punch": "受付と回答で同じ情報を使えるようにし、引き継ぎ時の重複確認を減らす。"
     },
     {
       "pattern": "nested-columns",
-      "title": "重視する条件と選択肢の適合を分けて比較する",
+      "title": "定常業務と個別対応に適した導入案",
       "rowHeading": "評価軸",
       "groups": [
         "用途別の重要度",
@@ -2219,15 +2060,12 @@
         }
       ],
       "galleryId": "G54",
-      "category": "階層・判断・実行",
       "contentWidth": "wide",
-      "use": "親見出しで子列を束ね、列の包含関係を複数段で示す。",
-      "showPunch": false,
-      "layoutName": "多段列見出し"
+      "showPunch": false
     },
     {
       "pattern": "vertical-process",
-      "title": "縦型ステップで作業と成果物を対応させる",
+      "title": "現状把握から始める業務改善計画",
       "columns": [
         "工程",
         "主な作業",
@@ -2260,15 +2098,12 @@
         }
       ],
       "galleryId": "G55",
-      "category": "階層・判断・実行",
       "contentWidth": "wide",
-      "use": "縦に並ぶステップに対し、複数の観点を列で対応させる。",
-      "showPunch": false,
-      "layoutName": "縦型ステップ＋対応列"
+      "showPunch": false
     },
     {
       "pattern": "classification-actions",
-      "title": "対象を分類し、条件に応じた対応を選ぶ",
+      "title": "対象サービス12件の利用状況と対応方針",
       "columns": [
         "対象全体",
         "利用状況",
@@ -2295,15 +2130,12 @@
         }
       ],
       "galleryId": "G56",
-      "category": "階層・判断・実行",
       "contentWidth": "wide",
-      "use": "対象を階層的に分類し、末端の区分に対応する説明を並べる。",
-      "showPunch": false,
-      "layoutName": "階層分類＋詳細"
+      "showPunch": false
     },
     {
       "pattern": "numbered-narrative",
-      "title": "方針とその根拠を、まとまりごとに伝える",
+      "title": "顧客からの評価を維持する運営改善策",
       "items": [
         {
           "heading": "既存の強みを維持しながら、運営を改善する",
@@ -2321,15 +2153,12 @@
         }
       ],
       "galleryId": "G57",
-      "category": "階層・判断・実行",
       "contentWidth": "standard",
-      "use": "番号・見出し・本文の組を縦に並べ、複数の項目を整理する。",
-      "showPunch": false,
-      "layoutName": "番号付きテキストブロック"
+      "showPunch": false
     },
     {
       "pattern": "workpackage",
-      "title": "検討作業・成果物・前提条件を一枚にまとめる",
+      "title": "改善計画の策定に必要な作業と成果物",
       "activityHeading": "主な検討作業",
       "outputHeading": "成果物",
       "activities": [
@@ -2366,15 +2195,12 @@
         "判断する責任者を設定"
       ],
       "galleryId": "G58",
-      "category": "階層・判断・実行",
       "contentWidth": "wide",
-      "use": "主となる情報を広い列に、関連する情報を狭い列に配置する。",
-      "showPunch": false,
-      "layoutName": "主列＋補助列"
+      "showPunch": false
     },
     {
       "pattern": "share-explanation",
-      "title": "構成の変化を、その理由と合わせて示す",
+      "title": "標準対応の割合を40%から60%に引き上げる",
       "chartHeading": "対応方法の構成比",
       "detailHeading": "変化の背景",
       "periods": [
@@ -2408,15 +2234,12 @@
         }
       ],
       "galleryId": "G59",
-      "category": "階層・判断・実行",
       "contentWidth": "wide",
-      "use": "二時点・二条件の構成比を比較し、区分ごとの説明を対応させる。",
-      "showPunch": false,
-      "layoutName": "構成比変化＋詳細"
+      "showPunch": false
     },
     {
       "pattern": "stage-gate",
-      "title": "段階ごとの作業・成果物・判断条件",
+      "title": "試行から本格展開へ進むための条件",
       "stages": [
         {
           "label": "把握",
@@ -2456,16 +2279,13 @@
         }
       ],
       "galleryId": "G60",
-      "category": "階層・判断・実行",
       "contentWidth": "wide",
-      "use": "横に並ぶステップに複数の情報行を対応させ、特定の行を帯で区別する。",
       "showPunch": true,
-      "punch": "成果物と移行条件を揃え、段階ごとに実施を判断する。",
-      "layoutName": "横型ステップ＋強調行"
+      "punch": "試行で効果と負担を確認したうえで、対象を広げる。"
     },
     {
       "pattern": "box-columns",
-      "title": "同じ観点で、三つの選択肢を比較する",
+      "title": "業務の標準化・集約化・分散化の比較",
       "columns": [
         {
           "label": "標準化",
@@ -2497,15 +2317,12 @@
         "設計時の論点"
       ],
       "galleryId": "G61",
-      "category": "カラム・入れ子",
       "contentWidth": "wide",
-      "use": "箱型の列見出しの下に内容を並べ、必要に応じて共通の行観点を設ける。",
-      "showPunch": false,
-      "layoutName": "ボックスカラム"
+      "showPunch": false
     },
     {
       "pattern": "circle-columns",
-      "title": "三つの観点から、実行できるかを確認する",
+      "title": "施策の実行可否を判断する条件",
       "columns": [
         {
           "label": "価値",
@@ -2533,15 +2350,12 @@
         }
       ],
       "galleryId": "G62",
-      "category": "カラム・入れ子",
       "contentWidth": "wide",
-      "use": "円形の見出しの下に説明を並べ、同格の要素を示す。円面積は量を表さない。",
-      "showPunch": false,
-      "layoutName": "円見出しカラム"
+      "showPunch": false
     },
     {
       "pattern": "nested-box-columns",
-      "title": "共通の方針と個別の施策を階層で整理する",
+      "title": "顧客体験と業務運営の改善策",
       "columns": [
         {
           "label": "顧客体験の改善",
@@ -2583,15 +2397,12 @@
         }
       ],
       "galleryId": "G63",
-      "category": "カラム・入れ子",
       "contentWidth": "wide",
-      "use": "親カラムの中に子項目を配置し、所属関係を示す。",
-      "showPunch": false,
-      "layoutName": "入れ子ボックスカラム"
+      "showPunch": false
     },
     {
       "pattern": "label-columns",
-      "title": "項目ごとの要点を、余計な囲みなく比較する",
+      "title": "短期・中期の改善と継続的な取り組み",
       "columns": [
         {
           "label": "短期の改善",
@@ -2646,11 +2457,8 @@
         }
       ],
       "galleryId": "G64",
-      "category": "カラム・入れ子",
       "contentWidth": "wide",
-      "use": "各カラム内で短いラベルと説明を対応させ、同じ位置で読み比べる。",
-      "showPunch": false,
-      "layoutName": "ラベル付きカラム"
+      "showPunch": false
     },
     {
       "columns": [
@@ -2692,13 +2500,10 @@
         }
       ],
       "pattern": "table-dark-head",
-      "title": "列の役割を明確にして、詳細を読みやすく整理する",
-      "use": "帯状の背景で列見出しを区別し、行・列の情報を整理する。",
+      "title": "受付から引き継ぎまでの課題と改善案",
       "galleryId": "G65",
-      "category": "カラム・入れ子",
       "contentWidth": "wide",
-      "showPunch": false,
-      "layoutName": "帯見出しテーブル"
+      "showPunch": false
     },
     {
       "columns": [
@@ -2740,17 +2545,14 @@
         }
       ],
       "pattern": "table-plain-head",
-      "title": "見出しと本文を左から自然に読みつなぐ",
-      "use": "背景を付けない文字見出しと区切り線で、行・列の情報を整理する。",
+      "title": "業務手順を見直す際の確認事項",
       "galleryId": "G66",
-      "category": "カラム・入れ子",
       "contentWidth": "wide",
-      "showPunch": false,
-      "layoutName": "テキスト見出しテーブル"
+      "showPunch": false
     },
     {
       "pattern": "circle-row-columns",
-      "title": "同じ観点を使って、対象ごとの違いを整理する",
+      "title": "既存顧客・新規顧客・協力先への対応",
       "columns": [
         "重視すること",
         "対応の方向",
@@ -2783,15 +2585,12 @@
         }
       ],
       "galleryId": "G67",
-      "category": "カラム・入れ子",
       "contentWidth": "wide",
-      "use": "円・楕円形の行見出しに複数の列を対応させる。見出しの面積は量を表さない。",
-      "showPunch": false,
-      "layoutName": "円見出し行マトリクス"
+      "showPunch": false
     },
     {
       "pattern": "nested-summary",
-      "title": "全体の評価と、その内訳を階層で伝える",
+      "title": "事業の強みと今後の改善課題",
       "overview": {
         "label": "事業の全体像",
         "text": "安定した品質と柔軟な対応を強みに、継続的な取引を築いている。"
@@ -2827,15 +2626,12 @@
         }
       ],
       "galleryId": "G68",
-      "category": "見出しの包含関係",
       "contentWidth": "wide",
-      "use": "親見出しから伸びる帯で子項目の所属範囲を示し、各見出しに本文を対応させる。",
-      "showPunch": false,
-      "layoutName": "入れ子行見出し"
+      "showPunch": false
     },
     {
       "pattern": "nested-classification",
-      "title": "分類の深さが異なる対象を、共通の指標で比較する",
+      "title": "サービスの継続判断と対応方針",
       "levels": [
         "対象",
         "区分",
@@ -2871,16 +2667,13 @@
         }
       ],
       "galleryId": "G69",
-      "category": "見出しの包含関係",
       "contentWidth": "wide",
-      "use": "深さの異なる分類階層を並べ、末端の説明位置を揃える。",
-      "showPunch": false,
-      "layoutName": "不均等階層分類"
+      "showPunch": false
     },
     {
       "pattern": "vertical-steps",
-      "title": "縦型ステップで検討の流れを示す",
-      "punch": "説明が長い工程は縦に並べ、順序と各段階で行うことを明確にする。",
+      "title": "試行結果を踏まえた改善方針の決定",
+      "punch": "対象を絞って改善案を試し、結果をもとに実施範囲と担当を決める。",
       "showPunch": true,
       "steps": [
         {
@@ -2909,18 +2702,15 @@
         }
       ],
       "galleryId": "G70",
-      "category": "階層・判断・実行",
-      "contentWidth": "standard",
-      "use": "番号と縦の接続線でステップの順序を示し、見出しと説明を対応させる。",
-      "layoutName": "番号付き縦型ステップ"
+      "contentWidth": "standard"
     },
     {
       "pattern": "vertical-arrow-steps",
       "columnsMode": "three",
       "arrowStyle": "pentagon",
-      "title": "短いステップ名・見出し・本文を3列で示す",
+      "title": "業務改善案の選定と実施方針の合意",
       "showPunch": true,
-      "punch": "上から下へ進む流れを示し、各工程で行うことを横に対応させる。",
+      "punch": "期待する効果と実行に必要な負担を比較し、関係者で実施方針を決める。",
       "steps": [
         {
           "short": "把握",
@@ -2948,18 +2738,15 @@
         }
       ],
       "galleryId": "G71",
-      "category": "階層・判断・実行",
-      "contentWidth": "wide",
-      "use": "上辺直線・下端三角の矢羽を縦に並べ、短いラベル・見出し・本文の3列で構成する。",
-      "layoutName": "縦型矢羽・3列／上辺直線"
+      "contentWidth": "wide"
     },
     {
       "pattern": "vertical-arrow-steps",
       "columnsMode": "three",
       "arrowStyle": "chevron",
-      "title": "短いステップ名・見出し・本文を3列で示す",
+      "title": "業務改善案の選定と実施方針の合意",
       "showPunch": true,
-      "punch": "上から下へ進む流れを示し、各工程で行うことを横に対応させる。",
+      "punch": "期待する効果と実行に必要な負担を比較し、関係者で実施方針を決める。",
       "steps": [
         {
           "short": "把握",
@@ -2987,18 +2774,15 @@
         }
       ],
       "galleryId": "G72",
-      "category": "階層・判断・実行",
-      "contentWidth": "wide",
-      "use": "上辺に切り込みのある矢羽を縦に並べ、短いラベル・見出し・本文の3列で構成する。",
-      "layoutName": "縦型矢羽・3列／切り込み"
+      "contentWidth": "wide"
     },
     {
       "pattern": "vertical-arrow-steps",
       "columnsMode": "two",
       "arrowStyle": "pentagon",
-      "title": "見出し入りの矢羽と本文を2列で示す",
+      "title": "業務改善案の選定と実施方針の合意",
       "showPunch": true,
-      "punch": "上から下へ進む流れを示し、各工程で行うことを横に対応させる。",
+      "punch": "期待する効果と実行に必要な負担を比較し、関係者で実施方針を決める。",
       "steps": [
         {
           "short": "把握",
@@ -3026,18 +2810,15 @@
         }
       ],
       "galleryId": "G73",
-      "category": "階層・判断・実行",
-      "contentWidth": "wide",
-      "use": "上辺直線・下端三角の矢羽に見出しを入れ、本文と2列で対応させる。",
-      "layoutName": "縦型矢羽・2列／上辺直線"
+      "contentWidth": "wide"
     },
     {
       "pattern": "vertical-arrow-steps",
       "columnsMode": "two",
       "arrowStyle": "chevron",
-      "title": "見出し入りの矢羽と本文を2列で示す",
+      "title": "業務改善案の選定と実施方針の合意",
       "showPunch": true,
-      "punch": "上から下へ進む流れを示し、各工程で行うことを横に対応させる。",
+      "punch": "期待する効果と実行に必要な負担を比較し、関係者で実施方針を決める。",
       "steps": [
         {
           "short": "把握",
@@ -3065,10 +2846,7 @@
         }
       ],
       "galleryId": "G74",
-      "category": "階層・判断・実行",
-      "contentWidth": "wide",
-      "use": "上辺に切り込みのある矢羽に見出しを入れ、本文と2列で対応させる。",
-      "layoutName": "縦型矢羽・2列／切り込み"
+      "contentWidth": "wide"
     }
   ]
 }

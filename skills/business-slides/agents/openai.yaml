@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Slides"
+  short_description: "骨子に合わせてページごとに図解や配置を設計し、編集できるPowerPointを作る"
+  default_prompt: "$business-slides を使って、添付の骨子から、各ページの内容と分量に合う図表や配置を考えてPowerPointを作ってください。"

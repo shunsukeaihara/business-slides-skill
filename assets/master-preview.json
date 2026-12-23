@@ -3,14 +3,14 @@
   "slides": [
     {
       "pattern": "cover",
-      "title": "会社マスター確認用",
+      "title": "業務改善の方針と実行計画",
       "subtitle": "表紙・本文・比較・表・チャート\n以下の文面・数値はデザイン確認用の例です。",
       "contentWidth": "wide",
       "showPunch": false
     },
     {
       "pattern": "focus",
-      "title": "本文の読みやすさと見出しの階層",
+      "title": "改善案の採用前に確認する条件",
       "items": [
         "背景の把握",
         "比較・検証",
@@ -37,7 +37,7 @@
     },
     {
       "pattern": "compare",
-      "title": "比較カラムとパンチラインの確認",
+      "title": "既存の仕組みを活かす案と共通化する案",
       "columns": [
         {
           "label": "選択肢A",
@@ -60,11 +60,11 @@
       ],
       "contentWidth": "wide",
       "showPunch": true,
-      "punch": "効果だけでなく、実行条件と残る制約を合わせて比較する。"
+      "punch": "既存の仕組みなら早く着手でき、共通化すれば対応範囲を広げられる。"
     },
     {
       "pattern": "evidence",
-      "title": "行列の見出しと高密度な本文の確認",
+      "title": "業務の課題と対応方針",
       "columns": [
         "観察された事実",
         "読み取り",
@@ -101,7 +101,7 @@
     },
     {
       "pattern": "bars",
-      "title": "チャートの色と数値ラベルの確認",
+      "title": "受付件数は対象Aが82件で最多",
       "max": 100,
       "rows": [
         {
@@ -125,7 +125,7 @@
           "value": 18
         }
       ],
-      "note": "数値は例示。単位：件。棒の原点は0。",
+      "note": "数値は例示。単位：件。",
       "contentWidth": "standard",
       "showPunch": false
     }

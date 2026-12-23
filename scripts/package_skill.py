@@ -3,8 +3,18 @@ import argparse
 from pathlib import Path
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
-ROOT = Path(__file__).resolve().parents[1]
-INCLUDE = ('SKILL.md', 'README.md', 'agents', 'assets', 'references', 'scripts', 'masters/neutral')
+ROOT = Path(__file__).resolve().parents[1] / 'skills' / 'business-slides'
+# Ship rendered examples and production tools only. Gallery sources stay in the repository.
+INCLUDE = (
+    'SKILL.md', 'README.md', 'agents', 'references', 'masters/neutral',
+    'scripts/inspect_html.mjs', 'scripts/inspect_template.py', 'scripts/normalize_pptx.py',
+    'assets/slide-layout.js', 'assets/gallery.html', 'assets/gallery-thumbs',
+    'assets/layout-gallery.html', 'assets/layout-gallery-wide.html',
+    'assets/layout-forms.html', 'assets/layout-forms-wide.html',
+    'assets/brand-coverLogo.png', 'assets/brand-footerLogo.png',
+    'assets/gallery-figures.pptx', 'assets/logistics-pictograms.png',
+    'assets/logistics-process.svg', 'assets/logistics-detail.svg',
+)
 SKIP = {'.DS_Store', '__pycache__', 'node_modules', '.git'}
 
 def package(output):

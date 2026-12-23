@@ -1,105 +1,153 @@
-# Business Slides Skill
+# Business Slides
 
-**[dom-to-pptx](https://github.com/atharva9167j/dom-to-pptx) を利用し、HTMLで設計したスライドを編集可能なPowerPoint（.pptx）へ変換するスキルです。**
+議事録、企画メモ、集計データなどをもとに、提案書や経営会議資料を作るAIスキルです。読者に何を判断してほしいかを整理し、ページ構成の提案から、図表を使ったHTMLや編集可能なPowerPointの作成まで依頼できます。
 
-本スキルは構成・デザイン・会社別マスタ・検証手順を提供し、PowerPointへの変換は `dom-to-pptx` が担います。77の構成見本を収録し、13:9・16:9に対応します。
+[導入方法](#導入方法) · [画像とSVGの使い分け](#画像とsvgの使い分け) · [77の図表・レイアウト見本を見る](https://shunsukeaihara.github.io/business-slides-skill/) · [スキルのZIPをダウンロード](https://shunsukeaihara.github.io/business-slides-skill/business-slides.zip)
 
-[インタラクティブ・ギャラリー](https://shunsukeaihara.github.io/business-slides-skill/)
+## こんなふうに依頼できます
 
-## 骨子とレイアウトを一緒に設計する
+資料を添付するか、メモをチャットに貼り付けて、**誰に、何を伝え、どこまで作ってほしいか**を伝えます。ページ数や比率、会社の書式に指定があれば添えてください。
 
-ギャラリーは構成・図表の参考例集であり、固定レイアウトを選択して内容を流し込むことを前提にしません。各スライドの主題・情報の関係・文章量を整理しながら、配置や図表を組み替え・拡張します。見出しはすべて資料の内容から作り、必要なら参考例にないHTML構成も設計します。生成スクリプトは見本再現の補助です。
+### まず構成を相談する
 
-詳しくは[骨子から構成・表現を設計する](references/composition-workflow.md)を参照してください。
+> Business Slidesで、この議事録から役員会向けに5ページの骨子を提案してください。来期の投資判断に必要な情報と、まだ足りない根拠を整理してください。資料化は構成を確認してからにします。
 
-## 見本
+### 数値を図表にしてPowerPointを作る
 
-`assets/gallery.html` をブラウザで開くと、用途検索、比率切り替え、入力JSONの確認ができます。
+> 添付の地域別売上と前年実績を使って、営業会議向けのPowerPointを16:9で作ってください。増減の大きい地域が分かるグラフを入れ、数値の単位と対象期間を明記してください。
 
-- 比較・カラム・入れ子見出し・分類
-- 工程・時系列・作業と成果物
-- 因果・関係・組織・共通基盤
-- 棒・折れ線・構成比・分布・ポートフォリオ
+### 手元の骨子から、その資料に合う図を作る
 
-数値と文面はすべて例示です。実際の業務データではありません。
+> 新拠点の開設までに、設備の搬入と採用を並行して進めます。両方が完了したら研修を始めます。搬入だけが遅れた場合は既存拠点で研修できます。この例外も含めて、開始条件が一目で分かる1枚を作ってください。
 
-## 必要なスキルと変換エンジン
+骨子は文章や箇条書きのまま渡せます。この例なら、並行して進む二つの作業を研修の開始点で合流させ、搬入遅延時の別経路を添えます。項目の数、説明の長さ、重要な例外に応じて、ページごとに配置や図を組み立てます。
 
-PowerPointを作成する場合は、次の両方を利用します。
+### 見本を参考にHTMLで確認する
 
-- **`business-slides`（本スキル）**：情報の構成、マスタ、レイアウト、HTML生成、画像検証、必要に応じた編集構造の補正。
-- **`dom-to-pptx-skill` と `dom-to-pptx` の実行環境**：HTMLから編集可能なPPTXへの変換。別途用意し、同スキルの制作・変換手順に従ってください。
+> ギャラリーのG04を参考に、左に施策の全体像、右に優先施策の詳細を置いてください。まず1ページ分のHTMLとプレビュー画像を見たいです。
 
-変換エンジンやそのスキルは、このリポジトリには同梱していません。ギャラリーの閲覧とHTML生成だけなら、PowerPoint変換環境は不要です。
+[ギャラリー](https://shunsukeaihara.github.io/business-slides-skill/)では用途で検索し、13:9と16:9の見え方を比較できます。カードの見出しには「複数の項目の大小と順位を比べる」といった用途と、それに合う「横棒グラフ」などのレイアウト名が並びます。各図の「対象A」「条件」などは配置を説明するラベルです。77例にない構成も依頼できます。
 
-制作の流れは **内容の整理 → HTML生成 → 画像確認 → dom-to-pptxで変換 → PPTXの画像・編集構造確認** です。具体的な変換コマンドと補正手順は[制作手順](references/production.md)を参照してください。
+### 会社のテンプレートを次回も使う
 
-## インストール用ZIP
+> 添付のPOTXから、配色、書体、余白、ロゴ、表紙を取り込んでください。確認用のページを見ながら調整し、次回も使える設定と素材をまとめてください。
 
-**[business-slides.zip をダウンロード](https://shunsukeaihara.github.io/business-slides-skill/business-slides.zip)**
+既存のPPTXやPOTXを参考に、スキルで再利用できる「会社マスター」を作ります。PowerPoint固有のテーマやアニメーションなどは完全には移植できません。次回は受け取ったマスター一式を指定してください。会社指定がない場合はロゴなしの汎用書式を使えます。
 
-`main`の更新・手動実行時にGitHub Actionsで生成し、ギャラリーと同時に公開します。ZIPの最上位は`business-slides/`で、その直下に`SKILL.md`があります。Git履歴、CI設定、会社固有のマスタは含めません。
+## 画像とSVGの使い分け
 
-Claudeの「Customize → Skills → ＋ → Create skill → Upload a skill」から、このZIPを登録できます。Claude Codeでは解凍した`business-slides`フォルダを`~/.claude/skills/`に配置します。PPTX生成には別途`dom-to-pptx-skill`と変換環境が必要で、ZIP登録だけで依存環境が導入されるわけではありません。
+Codexには、**何を見せたいか、PowerPointでどこを直したいか**を伝えると、用途に合わせて素材を作れます。SVGはCodexがコードで直接作成できます。イラストや写真風の素材には、利用中のCodexに画像生成機能があればそれを使えます。どちらも専用の追加スキルは不要です。
 
-Actionsの実行結果にも`business-slides-package`として保存します。こちらはGitHubのartifact用ZIPの中に配布用ZIPが入るため、スキル登録には中の`business-slides.zip`を使用してください。
+| 見せたいもの | おすすめの作り方 |
+|---|---|
+| 手順や役割を表すアイコン、線画 | SVGで描き、線幅や大きさを揃える。あとから修正できるよう元の `.svg` も受け取る |
+| サービスの利用場面、完成イメージ | 画像生成で文字のないイラストを作る。実物を正確に示す場合は手元の写真や図面を渡す |
+| 数値グラフ、条件分岐、担当者名 | 提供データから図形と文字を配置する。PowerPointで変更する部分は個別に編集できるよう依頼する |
 
-ローカルで同じパッケージを作成する場合：
+たとえば、研修の案内資料なら次のように依頼できます。
 
-```sh
-python3 scripts/package_skill.py --out output/business-slides.zip
-```
+> 研修初日の受付、座学、実習を表すアイコンを、線幅を揃えたSVGで3点作ってください。工程名と時刻はPowerPointで変更できるようにし、元のSVGもください。
 
-## 使い方
+> 表紙の右半分に、新入社員が先輩から機器の操作を教わる場面のイラストを生成してください。文字やロゴは入れず、左半分にタイトルと開催日を置いてください。
 
-このフォルダをスキルとして配置し、`SKILL.md` を参照してください。PowerPointへの変換には、別途 `dom-to-pptx-skill` と対応する実行環境が必要です。変換エンジン本体はこのリポジトリには含みません。
+画像生成機能が使えない場合は、手元の画像を添付するか、簡単な図ならSVGでの作成を依頼できます。SVGもPowerPointへの変換時に1枚の画像になることがあります。図中の文字や矢印を1つずつ直したい場合は、PowerPointのテキストと図形での作成を指定してください。
 
-HTML生成はNode.js標準ライブラリだけで実行できます。
+## 導入方法
 
-```sh
-node scripts/build_html.mjs \
-  --master masters/neutral/master.json \
-  --data assets/pattern-examples.json \
-  --aspect 16:9 \
-  --out output/gallery.html
-```
+**骨子やレイアウトの相談にはBusiness Slides本体だけで十分です。** HTMLの自動検査やPowerPointの作成には、作業を実行する環境で追加のツールを用意します。
 
-同じ出力先を更新する場合は `--overwrite yes` を追加します。
+### Codex・Claude Codeで使う
 
-## ディレクトリ
-
-- `masters/neutral/`：汎用マスタと架空のCOMPANYロゴ
-- `references/`：構成の選択、配列、階層、文字、編集構造のルール
-- `assets/`：ギャラリー、HTML見本、入力JSON、検査用JS
-- `scripts/`：生成、画像取得、PowerPointの構造補正
-
-会社固有のマスタや元の参考資料は同梱しません。個別の会社マスタは公開リポジトリの外で管理し、`--master` で指定してください。
-
-## 検証環境
-
-画像取得にはPuppeteerとChrome等のブラウザ、PowerPoint構造補正にはPython 3とlxml、サムネイル生成にはPillowを使用します。導入手順と変換コマンドは `references/production.md` を参照してください。
-
-フォントは同梱していません。マスタの英文・日本語フォントを利用環境に合わせて指定し、変換後の文字組みを確認してください。チャート見本は編集可能な図形であり、Excel連動のネイティブチャートではありません。
-
-## 新しい構成を追加するとき
-
-見本の外観だけでなく、伝える関係と使い分けを定義します。両比率のHTMLと変換後のPowerPointを画像で確認してください。元の例示文面を実績として使わないでください。
-
-## インタラクティブな公開ギャラリー
-
-GitHub Pagesで検索・カテゴリ絞り込み・画面比率切り替え・入力JSONの表示とコピーが利用できます。
-
-1. GitHubリポジトリの Settings → Pages → Source で **GitHub Actions** を選択。
-2. `main` にpushするか、Actionsの **Publish interactive gallery** を手動実行。
-3. デプロイ結果のURLを開く。
-
-`main` の更新に合わせて自動デプロイします。ローカルで同じ公開用サイトを確認する場合：
+[Node.js](https://nodejs.org/ja/download) 22.20以上（npm・npxを含む）と[Git](https://git-scm.com/downloads)を用意し、資料を作るプロジェクトのフォルダで実行します。
 
 ```sh
-node scripts/build_pages.mjs
-python3 -m http.server 8000 --directory _site
+npx skills add shunsukeaihara/business-slides-skill
 ```
 
-`http://localhost:8000/` を開きます。公開するファイルはギャラリーと構成の説明に限定し、会社別マスタ・元資料・検証ファイルは含めません。スライド本文やサムネイルを変更した場合は、HTMLと画像の検証・再生成を済ませてからコミットしてください。Pagesのワークフローは変換環境を必要とせず、確認済みの見本を配信します。
+[skills CLI](https://github.com/vercel-labs/skills) の選択画面が出たら利用先を選びます。全プロジェクトで使う場合は `npx skills add` のコマンド末尾に `-g` を付けます。
 
-[GitHub Pagesの公式手順](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+導入後は新しい会話を開き、Codexでは `$business-slides`、Claude Codeでは `/business-slides` に続けて依頼を書きます。
+
+### ZIPで登録する
+
+[スキルのZIP](https://shunsukeaihara.github.io/business-slides-skill/business-slides.zip) をダウンロードします。ClaudeのWeb版では「Customize → Skills → ＋ → Create skill → Upload a skill」からZIPを登録します。
+
+手動で導入する場合は、解凍した `business-slides` フォルダをCodexなら `~/.agents/skills/`、Claude Codeなら `~/.claude/skills/` に置きます。クラウドで資料を作成する場合は、その環境で利用できるツールを確認してください。
+
+## 追加ツールの導入
+
+PowerPointまで作る場合は、HTMLの自動検査から順に進めます。スキルを `-g` で登録した場合も、以下のツールは資料を作るプロジェクトに導入します。
+
+`package.json` があるフォルダで以下のコマンドを実行します。**新しい作業フォルダで始める場合**は、最初に `npm init -y` を実行して `package.json` を作ってください。
+
+### 1. HTMLの自動検査
+
+完成したHTMLを見るだけならブラウザで開けます。各ページの画像出力や、文字のはみ出し・配置の検査にはPuppeteerとChromeを使います。
+
+```sh
+npm install puppeteer@25
+npx puppeteer browsers install chrome
+```
+
+### 2. PowerPointへの変換
+
+[dom-to-pptx](https://github.com/atharva9167j/dom-to-pptx) は変換ツールです。2行目で、同じパッケージに付属する変換・検証用の `dom-to-pptx-skill` を登録します。Business Slidesと同じエージェントを選んでください。
+
+```sh
+npm install dom-to-pptx@2.1.3
+npx skills add ./node_modules/dom-to-pptx --skill dom-to-pptx-skill
+```
+
+### 3. 編集できる図形と箇条書きの補正
+
+[Python 3](https://www.python.org/downloads/) と `lxml` を使います。以下は専用の仮想環境を作る手順です。既存のPPTX・POTXから会社の書式を調べるだけなら、Python 3の標準ライブラリで実行できます。
+
+**macOS・Linux**
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install lxml
+```
+
+**Windows（PowerShell）**
+
+```powershell
+py -3 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install lxml
+```
+
+新しいターミナルで作業するときは、macOS・Linuxでは再度 `. .venv/bin/activate` を実行します。Windowsでは `.\.venv\Scripts\python.exe` をPythonの実行ファイルに指定します。
+
+### 4. PowerPointの表示確認
+
+PowerPointまたは[LibreOffice Impress](https://www.libreoffice.org/download/download-libreoffice/)で変換後のファイルを開きます。日本語の改行や文字幅を揃えるには、作成側と閲覧側に同じフォントを用意します。指定がなければ[Noto Sans JP](https://fonts.google.com/noto/specimen/Noto+Sans+JP)を利用できます。
+
+<details>
+<summary>Linuxで全ページの確認画像を作る場合</summary>
+
+Ubuntu・Debianでは、次のコマンドでLibreOffice、PDFを画像化するPoppler、日本語フォントを導入できます。仮想環境を作成できない場合は `python3-venv` も導入してください。
+
+```sh
+sudo apt install libreoffice-impress poppler-utils fonts-noto-cjk
+soffice --headless --convert-to pdf slides.pptx
+pdftoppm -png slides.pdf slide
+```
+
+`slides.pptx` は作成したファイル名に置き換えてください。出力した画像で文字切れや図の位置を確認できます。
+
+</details>
+
+### 動作確認
+
+`npx skills list` で `business-slides` と `dom-to-pptx-skill` の登録を確認します。全プロジェクト向けに登録した場合は `npx skills list -g` を使います。`npx dom-to-pptx export --help` で変換コマンドの使い方が表示されたら、新しい会話で次の依頼を試してください。
+
+> 受付・座学・実習の順に進む研修を、1枚のPowerPointにしてください。工程名は編集できる文字にし、変換後の表示を確認して、プレビュー画像も添えてください。
+
+問題があれば、[変換と検証の手順](skills/business-slides/references/production.md)で各段階のコマンドを確認できます。
+
+## 受け取った資料を編集するとき
+
+- **PowerPoint** の本文や箇条書きは編集できます。見本のチャートは図形で構成され、Excelのデータとは連動しません。画像として配置した図の内部を編集したい場合は、図形での作成や元のSVGなども依頼してください。
+- **HTML** は画像などの付属ファイルと一緒に保存してください。
+- **会社マスター** は設定とロゴなどをまとめて管理してください。指定書体が閲覧環境にない場合、改行や文字の収まりが変わることがあります。

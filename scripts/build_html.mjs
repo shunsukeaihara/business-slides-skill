@@ -1,4 +1,4 @@
-/** Company-neutral HTML slide patterns. Node standard library only. */
+/** Rebuild the static gallery specimens. Not part of the installed skill. */
 import fs from 'node:fs/promises';
 import {extended} from './extended-patterns.mjs';
 import {compound} from './compound-patterns.mjs';
@@ -21,7 +21,7 @@ const logos={};for(const key of ['coverLogo','footerLogo'])if(master.brand[key])
  const src=path.resolve(path.dirname(masterPath),master.brand[key]);const dest=`brand-${key}${path.extname(src)}`;
  await fs.copyFile(src,path.join(path.dirname(out),dest));logos[key]=dest;
 }
-const helper=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../assets/slide-layout.js');
+const helper=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../skills/business-slides/assets/slide-layout.js');
 if(helper!==path.join(path.dirname(out),'slide-layout.js'))await fs.copyFile(helper,path.join(path.dirname(out),'slide-layout.js'));
 const safeColor=c=>{if(!/^#[0-9a-f]{6}$/i.test(c))throw Error('Use six-digit hex colors');return c;};
 Object.entries(C).forEach(([k,v])=>Array.isArray(v)?v.forEach(safeColor):safeColor(v));
