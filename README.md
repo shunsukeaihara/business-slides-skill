@@ -2,7 +2,7 @@
 
 内容と構成が決まった骨子を、図表を使ったHTMLや編集可能なPowerPointに仕上げるAIスキルです。各ページで伝えたいことに合わせて、図解と文章の配置を設計します。
 
-[導入方法](#導入方法) · [画像とSVGの使い分け](#画像とsvgの使い分け) · [77の図表・レイアウト見本を見る](https://shunsukeaihara.github.io/business-slides-skill/) · [スキルのZIPをダウンロード](https://shunsukeaihara.github.io/business-slides-skill/business-slides.zip)
+[Codex Cloudで使う](docs/codex-cloud.md) · [導入方法](#導入方法) · [画像とSVGの使い分け](#画像とsvgの使い分け) · [77の図表・レイアウト見本を見る](https://shunsukeaihara.github.io/business-slides-skill/) · [スキルのZIPをダウンロード](https://shunsukeaihara.github.io/business-slides-skill/business-slides.zip)
 
 ## 使い方
 
@@ -52,9 +52,11 @@ Codexには、**何を見せたいか、PowerPointでどこを直したいか**�
 
 ## 導入方法
 
-HTMLの作成と表示確認にはブラウザ環境を使います。PowerPointまで作成する場合は、変換と検証のツールも用意してください。
+### Codex Cloudで使う
 
-### Codex・Claude Codeで使う
+[Codex Cloudの利用ガイド](docs/codex-cloud.md)に沿って制作用の環境を作り、[セットアッププロンプト](docs/codex-cloud-setup.txt)の全文をセットアップチャットに貼り付けます。日本語のサンプル3枚をPPTXとPDFで確認して環境を保存すると、次回からはその環境を選んで骨子を渡せます。手元のPCへのツールのインストールは不要です。
+
+### 手元のCodex・Claude Codeで使う
 
 [Node.js](https://nodejs.org/ja/download) 22.20以上（npm・npxを含む）と[Git](https://git-scm.com/downloads)を用意し、資料を作るプロジェクトのフォルダで実行します。
 
@@ -70,11 +72,11 @@ npx skills add shunsukeaihara/business-slides-skill
 
 [スキルのZIP](https://shunsukeaihara.github.io/business-slides-skill/business-slides.zip) をダウンロードします。ClaudeのWeb版では「Customize → Skills → ＋ → Create skill → Upload a skill」からZIPを登録します。
 
-手動で導入する場合は、解凍した `business-slides` フォルダをCodexなら `~/.agents/skills/`、Claude Codeなら `~/.claude/skills/` に置きます。クラウドで資料を作成する場合は、その環境で利用できるツールを確認してください。
+手動で導入する場合は、解凍した `business-slides` フォルダをCodexなら `~/.agents/skills/`、Claude Codeなら `~/.claude/skills/` に置きます。
 
 ## 追加ツールの導入
 
-PowerPointまで作る場合は、HTMLの自動検査から順に進めます。スキルを `-g` で登録した場合も、以下のツールは資料を作るプロジェクトに導入します。
+手動で環境を用意する場合は、HTMLの自動検査から順に進めます。スキルを `-g` で登録した場合も、以下のツールは資料を作るプロジェクトに導入します。
 
 `package.json` があるフォルダで以下のコマンドを実行します。**新しい作業フォルダで始める場合**は、最初に `npm init -y` を実行して `package.json` を作ってください。
 

@@ -1,0 +1,121 @@
+$cloud-environment-onboarding:setup
+
+日本語のビジネス資料を作成するためのCodex Cloud環境をセットアップしてください。スキルとツールを導入し、実際に資料を生成・検証したうえで、今後のチャットに再利用できる環境設定の下書きを保存してください。進捗と結果は日本語でお願いします。
+
+## 1. 対象と作業範囲
+
+- このセットアップチャットで選択済みの環境とリポジトリを使ってください。環境設定の下書き、チェックアウトの実際の場所、README.md や AGENTS.md があればその内容を確認します。制作用リポジトリが未選択で、リポジトリなしでも作業できる場合は /workspace を起点に進めてください。
+- 公開スキルの配布元は shunsukeaihara/business-slides-skill です。開発用環境や開発用チェックアウトには依存しません。各クラウドタスクは分離済みなので、既存の作業領域を使い、明示依頼がない限り Git worktree は作成・提案しないでください。
+- ツールとキャッシュは /workspace/.slides、案件別の作業先は /workspace/projects/<案件名>/ とします。会社別マスターと共通素材は、指定された場合に制作用リポジトリの masters/ と assets/ または提供されたファイルから読み込みます。会社指定がない場合は汎用マスターを使います。
+- このセットアップでリポジトリのファイルを変更したり、commit、push、外部公開したりしないでください。実案件の原稿・成果物や認証情報を環境のスナップショットに含めないでください。常駐サーバーと公開ポートは不要です。
+
+## 2. ツールとスキルの導入
+
+利用できるものは再利用し、足りないものだけ導入してください。以下はLinuxのクラウド環境で動作実績のある組み合わせです。Pythonの追加ライブラリは必要に応じて /workspace/.slides 内の仮想環境に入れてください。
+
+- Node.js 22.20以上、npm、npx、Git
+- dom-to-pptx@2.1.3、puppeteer@24.43.1、@sparticuz/chromium@158.0.1
+- Python 3、lxml、Pillow
+- LibreOffice Impress（soffice）、Poppler（pdftotext、pdftoppm）、fontconfig、Noto Sans CJK JP
+
+npmの導入例です。パッケージとブラウザ本体は再起動後も使える場所に置いてください。
+
+    export D=/workspace/.slides
+    mkdir -p "$D/browser" "$D/cache" "$D/config" /workspace/projects
+    export PUPPETEER_SKIP_DOWNLOAD=true
+    npm install --prefix "$D" --no-audit --no-fund --save-exact dom-to-pptx@2.1.3 puppeteer@24.43.1 @sparticuz/chromium@158.0.1
+    cd "$D"
+    TMPDIR="$D/browser" node --input-type=module -e 'import chromium from "@sparticuz/chromium"; console.log(await chromium.executablePath())'
+
+実際に展開された実行ファイルを確認し、以降のシェルで次の設定を使えるようにしてください。必要に応じて実際のパスに合わせ、再利用できるシェルファイルにまとめてください。通常権限でブラウザの起動に失敗したら、環境の承認手順に従って検証してください。
+
+    export D=/workspace/.slides
+    export PATH="$D/node_modules/.bin:$PATH"
+    export PUPPETEER_EXECUTABLE_PATH="$D/browser/chromium"
+    export XDG_CACHE_HOME="$D/cache" XDG_CONFIG_HOME="$D/config"
+
+日本語の描画を確認します。汎用マスターの指定書体がなく、代替書体が日本語に対応していない場合、PDFで文字が欠けることがあります。次のコマンドで代替先を確認してください。
+
+    fc-match 'Hiragino Kaku Gothic ProN:lang=ja'
+    fc-match 'Noto Sans CJK JP'
+
+必要な場合は Noto Sans CJK JP の導入を確認し、スライド制作のプロセスだけに適用する fontconfig 設定を使ってください。以下は /etc/fonts/fonts.conf がある場合に $D/slides-fonts.conf として新規保存する内容です。既存の設定ファイルは上書きしないでください。
+
+<?xml version="1.0"?>
+<!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
+<fontconfig>
+  <include>/etc/fonts/fonts.conf</include>
+  <alias binding="strong">
+    <family>Hiragino Kaku Gothic ProN</family>
+    <prefer><family>Noto Sans CJK JP</family></prefer>
+  </alias>
+</fontconfig>
+
+この設定を使う場合は、以下を実行します。
+
+    export FONTCONFIG_FILE="$D/slides-fonts.conf"
+    fc-match 'Hiragino Kaku Gothic ProN:lang=ja'
+
+設定を使った場合は FONTCONFIG_FILE の指定を起動手順にも含めてください。
+
+次の2つのスキルを、リポジトリ外の永続化される場所に導入してください。Codexが読み込める書き込み可能な場所を優先します。/workspace/.agents が読み取り専用の場合も使える例です。
+
+    cd "$D"
+    npx --yes skills add shunsukeaihara/business-slides-skill --skill business-slides -a codex -y
+    npx --yes skills add ./node_modules/dom-to-pptx --skill dom-to-pptx-skill -a codex -y
+
+- 実際のインストール先と両方の SKILL.md を確認し、再起動で消える一時ファイルへのリンクが残っていないか確かめてください。例えば /workspace/.slides/.agents/skills/ 以下に入った場合は、その実際のパスを start_skill に書き、自動検出されなくても資料制作時に両スキルを直接読めるようにしてください。
+- 公開版の導入コミットと依存バージョンを記録してください。通常の資料制作のたびに自動更新しないでください。
+- ネットワークは必要な範囲に限定してください。導入先へのアクセスが不足する場合は、対象と理由を示し、必要な設定だけをレビュー用に提案してください。トークンやパスワードをチャットに求めないでください。
+
+## 3. 今後のチャットでの制作ルール
+
+以下を start_skill にも反映してください。クラウドタスクごとに作業領域が分かれていることと、明示依頼がない限り Git worktree を作成・提案しないことも記載してください。
+
+- 人間とLLMが通常の会話で合意した骨子を受け取ってから、business-slides を使います。会話、文章、箇条書き、添付ファイルのいずれでも受け付けます。既に確定した内容の再確認や、専用の入力形式への変換は不要です。
+- 指定された主張、根拠、留保、ページ順、枚数を保ちます。結論、数値、要約ページを勝手に追加しません。制作に影響する未決事項だけを確認します。
+- インストール済みの business-slides の SKILL.md と references/production.md を読み、PPTX変換時は dom-to-pptx-skill の SKILL.md も参照します。
+- 各ページの本文は情報の関係と分量からその場でHTML・CSSやSVGを設計します。ギャラリーは参考例です。見本にない図解も作り、固定のJSONテンプレートへの当てはめは行いません。
+- 比率は指定優先、未指定なら16:9。マスターは会社指定優先、未指定なら汎用・ロゴなし。仮ロゴはデザイン確認用に依頼されたときだけ使います。文字色はパンチラインや注記まで原則として本文と統一し、スキルの配色規定に従います。
+- 表紙、タイトル、パンチライン、罫線、ロゴ、ページ番号はマスターから生成し、PPTXのマスター・レイアウトに反映します。本文や図形は可能な範囲で編集可能にします。
+- 通常の納品物は編集可能なPPTXと確認用PDF。HTMLやプレビューのみの依頼では指定された範囲にとどめます。原稿・素材・検証結果は案件ごとに分け、同名の既存成果物を上書きしません。
+
+## 4. 実際に行う動作確認
+
+新しい検証用フォルダで、次の確定済みの架空の骨子から日本語スライドをちょうど3枚作ってください。16:9、汎用マスター、今回は仮ロゴあり。外部の画像や実データは不要です。
+
+1枚目　表紙
+題名「研修受付の混雑を減らす試行案」
+副題「運営会議用・動作確認のための架空事例」
+
+2枚目　タイトル「受付枠ごとの来場予定人数」
+パンチライン「9時10分の枠だけ、受付上限を10人超えます。」
+10分ごとの受付上限は30人。9時は20人、9時10分は40人、9時20分は25人。1マス5人の図を描き、6マス目の右端に共通の上限線を置いてください。人数と各時刻も編集できる文字で表示してください。
+
+3枚目　タイトル「受付での案内手順」
+パンチラインなし。入口で予約番号を確認し、照合できた人は受講票を受け取って研修室へ。照合できない人は脇の確認窓口で担当者が照合し、完了後に受講票の受取へ合流します。分岐と合流が分かる図を作ってください。
+
+以下は変換手順の例です。S は導入した business-slides の SKILL.md があるディレクトリ、W は新規の検証用フォルダ、D は /workspace/.slides に設定してください。Pythonの仮想環境が必要ならその実行ファイルを使ってください。導入版のCLIが異なる場合は同梱の手順と照合してください。
+
+references/production.md に従い、W の直下に source.html を作成してから以下を実行します。各段階で失敗したら原因を解消してから次へ進んでください。
+
+    node "$S/scripts/inspect_html.mjs" --html "$W/source.html" --write-html "$W/deck.html" --aspect 16:9 --sample-logo --out "$W/qa" --modules-dir "$D/node_modules"
+    "$D/node_modules/.bin/dom-to-pptx" export "$W/deck.html" --output "$W/raw.pptx" --width 13.333333333333 --height 7.5 --bw 1280 --bh 720 --no-pseudo --lang ja-JP
+    python3 "$S/scripts/normalize_pptx.py" --input "$W/raw.pptx" --layout "$W/qa/layout.json" --output "$W/editable.pptx"
+    soffice "-env:UserInstallation=file://$W/lo" --headless --convert-to pdf --outdir "$W" "$W/editable.pptx"
+    python3 "$S/scripts/verify_text.py" --layout "$W/qa/layout.json" --pptx "$W/editable.pptx" --pdf "$W/editable.pdf"
+    pdftoppm -png "$W/editable.pdf" "$W/qa/pptx"
+
+合格条件は以下のとおりです。
+
+- HTMLとPPTXとPDFが各3ページ。layout.json の issues は空で、review の指摘は内容を確認済み。
+- PPTXの内部構造で、表紙と本文、パンチラインの有無に対応するレイアウト、仮ロゴ、タイトルのプレースホルダー、スライド番号の自動フィールド、編集可能な本文と図形を確認する。
+- 文字照合に加え、最終PPTXから作ったPDFの全ページを画像で見て、日本語の欠落、文字切れ、重なり、マスターからのずれ、上限線、矢印、分岐・合流を確認する。
+- 問題があれば原因を直して再検証する。検査を無効にして通さない。フォントを代替した場合は指定と実際の書体を報告する。
+- 新しいシェルから保存予定の起動手順だけでツールと両スキルを参照できること、リポジトリに意図しない変更がないことも確認する。
+
+## 5. 環境設定の保存と報告
+
+- セットアップ用ツールで現在の下書きを読み、既存のリポジトリ、アクセス設定、無関係な設定を維持してください。install_script に再実行可能な導入手順、start_skill に実際のパス、起動方法、制作ルール、検証手順を保存してください。毎回の起動時にサンプル資料は生成しません。
+- 完了時に、導入したもの、実行した検証と結果、未確認事項、設定の下書き保存状況を簡潔に報告してください。検証用PPTXとPDFはチャットから開けるファイルリンクで渡してください。
+- ユーザーが「Save for future chats」で保存する手順と、保存後の新規チャットで両スキルと変換ツールの復元を確認する短い依頼文を示してください。下書きの保存、環境の公開、新規チャットでの復元確認は区別して報告してください。

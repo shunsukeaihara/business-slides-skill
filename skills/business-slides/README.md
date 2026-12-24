@@ -10,7 +10,11 @@
 
 Codexでアイコンや線画を作る場合は、SVGでの作成と元ファイルの保存を依頼できます。画像生成機能が使える環境では、利用場面などのイラストも作成できます。どちらも専用の追加スキルは不要です。PowerPointで修正する文字や矢印は、画像と分けて配置するように指定してください。
 
-## PowerPointを作る
+## Codex Cloudで使う
+
+[環境の作成とセットアッププロンプト](https://github.com/shunsukeaihara/business-slides-skill/blob/main/docs/codex-cloud.md)を参照してください。保存済みの環境を使う場合は、新しいチャットでその環境を選び、合意した骨子を渡します。
+
+## 手元でPowerPointを作る
 
 HTMLの自動検査とPowerPointへの変換には追加ツールを使います。Node.js 22.20以上の環境で、`package.json` があるプロジェクトのフォルダから実行します。新しい作業フォルダでは先に `npm init -y` を実行してください。
 
