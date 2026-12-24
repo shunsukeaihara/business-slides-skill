@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1] / 'skills' / 'business-slides'
 INCLUDE = (
     'SKILL.md', 'README.md', 'agents', 'references', 'masters/neutral',
     'scripts/inspect_html.mjs', 'scripts/inspect_template.py', 'scripts/normalize_pptx.py',
+    'scripts/master.mjs', 'scripts/pptx_master.py', 'scripts/verify_text.py',
     'assets/slide-layout.js', 'assets/gallery.html', 'assets/gallery-thumbs',
     'assets/layout-gallery.html', 'assets/layout-gallery-wide.html',
     'assets/layout-forms.html', 'assets/layout-forms-wide.html',

@@ -3,7 +3,7 @@ window.slideCollect = () => {
   const number = v => parseFloat(v) || 0;
   const color = v => { const m = v.match(/[\d.]+/g); return !m || (m.length === 4 && +m[3] === 0) ? null : m.slice(0,3).map(x => Math.round(+x).toString(16).padStart(2,'0')).join('').toUpperCase(); };
   const boxes = [], shapes = [], issues = [];
-  const textColors = new Map();
+  const textColors = new Map(), slideTexts = [];
   const slides = [...document.querySelectorAll('.slide')];
   const first=slides[0]?.getBoundingClientRect();
   const width=first?.width||0,height=first?.height||0;
@@ -11,6 +11,8 @@ window.slideCollect = () => {
   if(![[1040,720],[1280,720]].some(([w,h])=>Math.abs(width-w)<1&&Math.abs(height-h)<1))issues.push({problem:'unsupported-slide-size',width,height});
   slides.forEach((slide,index) => {
     const sr = slide.getBoundingClientRect();
+    const texts = [];
+    slideTexts.push(texts);
     // Report rendered text colors for review, including unmarked titles and inline spans.
     const walker = document.createTreeWalker(slide, NodeFilter.SHOW_TEXT);
     while (walker.nextNode()) {
@@ -18,6 +20,8 @@ window.slideCollect = () => {
       if (!node.data.trim() || !el.getClientRects().length) continue;
       const style = getComputedStyle(el);
       if (style.visibility !== 'visible') continue;
+      // Text inside SVG is part of an exported picture, not an editable run.
+      if (!(el instanceof SVGElement)) texts.push(node.data);
       const value = el instanceof SVGElement ? style.fill : style.color;
       if (!textColors.has(value)) textColors.set(value, new Set());
       textColors.get(value).add(index + 1);
@@ -44,6 +48,6 @@ window.slideCollect = () => {
       if ((el.matches('p,li,[data-slide-native]')) && (el.scrollHeight>el.clientHeight+2 || el.scrollWidth>el.clientWidth+2)) issues.push({slide:index+1,problem:'overflow',text:el.textContent.slice(0,60)});
     }
   });
-  return {version:3,width,height,slideCount:slides.length,boxes,shapes,issues,
+  return {version:4,slideTexts,width,height,slideCount:slides.length,boxes,shapes,issues,
     textColors: Array.from(textColors, ([color, pages]) => ({color, slides: [...pages]}))};
 };

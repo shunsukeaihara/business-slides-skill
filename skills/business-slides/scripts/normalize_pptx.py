@@ -1,5 +1,5 @@
 """Normalize explicitly marked HTML text containers into editable PPTX shapes.
-Requires lxml. Does not touch unmarked objects. Refuses ambiguous destructive merges.
+Requires lxml. Promotes inspected master fields when present. Refuses ambiguous destructive merges.
 """
 import argparse,json,re,copy
 from pathlib import Path
@@ -20,7 +20,8 @@ def main():
  parser=argparse.ArgumentParser();parser.add_argument('--input',required=True);parser.add_argument('--layout',required=True);parser.add_argument('--output',required=True);parser.add_argument('--overwrite',action='store_true');args=parser.parse_args()
  target=Path(args.output)
  if target.exists() and not args.overwrite:raise SystemExit('Output exists; choose another path or explicitly pass --overwrite.')
- manifest=json.loads(Path(args.layout).read_text());assert not manifest.get('issues'), 'Resolve HTML inspection issues first'
+ manifest=json.loads(Path(args.layout).read_text(encoding='utf-8'))
+ if manifest.get('issues'):raise ValueError('Resolve HTML inspection issues first')
  assert (manifest['width'],manifest['height']) in [(1040,720),(1280,720)], 'Unsupported HTML size'
  with ZipFile(args.input) as z:entries=[(i,z.read(i.filename)) for i in z.infolist()]
  presentation=E.fromstring(next(data for entry,data in entries if entry.filename=='ppt/presentation.xml'))
@@ -111,8 +112,14 @@ def main():
    data=E.tostring(root,xml_declaration=True,encoding='UTF-8',standalone=True)
   result.append((entry,data))
  assert len(changed)==len(manifest['boxes'])
+ parts={entry.filename:data for entry,data in result}
+ if 'frames' in manifest:
+  from pptx_master import apply_master
+  from verify_text import verify_pptx
+  apply_master(parts,manifest)
+  verify_pptx(manifest,parts)
  target.parent.mkdir(parents=True,exist_ok=True)
  with ZipFile(target,'w',ZIP_DEFLATED) as out:
-  for entry,data in result:out.writestr(entry,data)
+  for name,data in parts.items():out.writestr(name,data)
  print(json.dumps({'containers':len(changed),'bulletParagraphs':sum(c['bullets'] for c in changed)},ensure_ascii=False))
 if __name__=='__main__':main()

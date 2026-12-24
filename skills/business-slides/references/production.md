@@ -8,15 +8,11 @@
 - PPTXが必要な場合は `dom-to-pptx-skill` を読み、変換CLIとブラウザ、最終PPTXの描画環境を確認する。構造補正にはPython 3とlxmlを使う。変換側の一般的なデザイン推奨より、指定のマスターと資料の書式を優先する。
 - 必要なツールが利用できなければ、利用可能な形式で進め、不足している機能を説明する。追加導入は許可された範囲で行う。
 
-## ページごとにHTMLとCSSを書く
+## 本文と共通書式を分ける
 
-案件の作業先に `deck.html` を作る。`<section class="slide">` 一つが1ページになる。各ページの中身は自由に設計できる。骨子から直接、見出し、文章、図形、表、画像、注釈を必要な数だけ記述する。ページ固有のスタイルはそのページのクラスに限定する。
+作業先の `source.html` に、合意した骨子の順に `section.slide` を書く。表紙がある場合だけそのページに `data-cover` を付ける。1ページの図解など、本文から始めてもよい。
 
-1. [マスター](masters.md)から寸法・色・書体を読み、共通のCSSに反映する。文字色は `body` に本文色を指定し、パンチラインを含む各要素に継承させる。ロゴ等は使用するものだけ作業先へコピーし、相対パスで参照する。
-2. 読み手が比較する項目には共通の基準線を置く。残りの領域は内容に応じて配分する。図の上に注釈を置く場合は座標を指定し、説明が増減する領域にはCSS GridやFlexboxを使える。
-3. タイトルの下に結論を置く場合はその実高さと余白を確保する。本文に必要な高さは実際の改行を見て調整する。繰り返しのある図は案件用のコードで数値から位置を計算し、結果を静的HTMLに書き出してもよい。
-
-以下は16:9の作業開始時に使える最小限の文書。書体は環境にあるものに置き換える。空のページには、その案件で設計した要素とスタイルを追加する。
+各ページ直下の `p[data-master="title"]` に題名を、必要なときだけ `p[data-master="punch"]` に表紙の副題または本文のパンチラインを書く。どちらもプレーンテキストにする。共通部分のスタイルや罫線、ロゴ、ページ番号は生成処理に任せる。本文は骨子ごとにHTML・CSSを直接設計する。
 
 ```html
 <!doctype html>
@@ -25,14 +21,25 @@
 <style>
   * { box-sizing: border-box }
   body, p { margin: 0 }
-  body { font-family: "Noto Sans CJK JP", sans-serif; color: #111 }
-  .slide { position: relative; width: 1280px; height: 720px; background: white }
+  .slide { margin: 0 auto 12px }
+  .process { position: absolute; left: 60px; top: 200px; width: 900px }
 </style>
-<body data-slide-japanese-font="Noto Sans CJK JP">
-  <section class="slide"></section>
+<body>
+  <section class="slide" data-cover>
+    <p data-master="title">新拠点の開設計画</p>
+  </section>
+  <section class="slide">
+    <p data-master="title">研修の開始条件</p>
+    <p data-master="punch">設備の搬入が遅れた場合は、既存拠点で研修を始めます。</p>
+    <div class="process"><p>通常は設備の搬入と採用の両方が完了した時点で開始します。</p></div>
+  </section>
 </body>
 </html>
 ```
+
+- 本文の外枠は [マスター](masters.md) の左右余白の内側に置く。上端は `layout.bodyY`、パンチラインがある場合は `layout.bodyPunchY`、下端は `layout.bodyBottom`。汎用版では上端122pxまたは158px、下端666px。直下の本文要素はこの範囲に置き、内部ではGrid、Flexbox、絶対配置などを自由に使える。
+- 本文にはマスターの英日書体・本文色が継承される。図の大きさや位置は資料の数値・関係から決める。画像は作業先からの相対パスで指定する。計算やMermaid等の描画は先に済ませ、スクリプトを含まない静的HTMLを用意する。
+- 説明順や指定枚数を保つ。図解のための新しい数値や結論を足さない。
 
 ## PowerPointでの編集単位
 
@@ -42,20 +49,18 @@
 - リストを箱に入れる場合は、箱とリストを入れ子の別マーカーにせず、外側の箱だけをマークする。
 - 異なるサイズ・揃えの独立要素を重ねる矢羽などは、この単純コンテナのマーカーを付けず個別配置する。
 - 構造補正の対象は単純な`p`または1階層のリスト。画像・アイコン・ネストしたリスト・複雑なインライン書式を含めない。その場合は編集要件を保った個別実装と検証を行う。
-- 個別HTMLでは `body` の `data-slide-japanese-font` に補正用の日本語書体を指定する。PPTXで日本語が欠ける場合は、CSSの先頭の書体も日本語を収録しているか確認する。代替書体を使う場合は元の指定との差を伝え、再出力後の表示を確認する。
+- 日本語書体はマスターの `fonts.japanese` から設定する。代替が必要なら作業用マスターで使用可能なフォントに変更して再生成し、変更を報告する。
 
-## HTMLの検査
-
-1. 次のコマンドで各ページの画像と `layout.json` を作る。検査ツールは `slide-layout.js` を自動で読み込み、描画後の寸法や編集単位を記録する。
+## マスターを反映し、HTMLを検査する
 
 ```sh
-node SKILL_DIR/scripts/inspect_html.mjs --html WORK_DIR/deck.html --out WORK_DIR/qa --modules-dir PATH_TO_NODE_MODULES --browser PATH_TO_CHROME
+node SKILL_DIR/scripts/inspect_html.mjs --html WORK_DIR/source.html --write-html WORK_DIR/deck.html --aspect 16:9 --out WORK_DIR/qa --modules-dir node_modules
 ```
 
-`--modules-dir`はPuppeteerのある`node_modules`。通常の解決で見つかる場合は省略可。`--browser`はPuppeteerの既定ブラウザが使える場合は省略可。別のブラウザ操作環境を使う場合は `assets/slide-layout.js` を読み込んで `window.slideCollect()` を実行する。
-
-2. HTML画像を目視確認。`layout.json`の`issues`を解消する。検査ははみ出し等の補助であり、内容や美観の合格証明ではない。
-3. `layout.json` の `textColors` でHTMLの文字色と使用ページを確認する。本文色以外があれば、濃い面での白抜きや明示された指定など、必要な箇所だけかを確認する。特にパンチライン、注記、強調した数値を点検する。画像内の文字は描画結果で確認する。
+- `--aspect` は `16:9` または `13:9`。会社指定なら `--master PATH_TO_MASTER/master.json` を追加する。汎用マスターは既定でロゴなし。仮ロゴの指定があるときは `--sample-logo` を付ける。ロゴはHTMLに埋め込む。
+- `--write-html` は原稿と同じディレクトリの新規ファイルを指定する。既存ファイルは上書きしない。修正時は原稿を直し、新しいファイル名で出力する。変換には必ずこの生成済みHTMLを使う。`--browser PATH_TO_CHROME` でブラウザを指定できる。
+- 生成後のHTMLを再検査する場合は `--html WORK_DIR/deck.html` に切り替え、`--write-html` だけを外す。会社指定や仮ロゴのオプションは維持する。従来のマーカーのないHTMLも単独で検査できるが、共通書式の検査とPowerPointマスターの生成には上記の手順を使う。
+- `qa/layout.json` の `issues` は解消する。`master-mismatch` は該当ページ・部位・属性と期待値を確認する。位置や書式を上書きするCSS、本文のはみ出し、ロゴの不足を直す。`review` は本文の色やサイズの要確認箇所。`textColors` と合わせて、ユーザー指定や濃い背景での白抜きなどの理由があるか確かめる。全ページのPNGで読み順、重なり、画像内の文字も確認する。
 
 ## PPTXの変換と構造補正
 
@@ -67,17 +72,29 @@ npx dom-to-pptx export WORK_DIR/deck.html --output WORK_DIR/raw.pptx --width 13.
 
 13:9では `--width 10.833333333333 --height 7.5 --bw 1040 --bh 720` を指定する。補正処理はHTMLの寸法とPPTXの実寸の一致を検査する。
 
-箱と文字が分かれた場合や、箇条書き・矢羽を編集可能にする場合は、次のコマンドで補正する。`data-slide-shape="chevron"` の背景はPowerPointの矢羽図形に変換される。
+本文に補正対象の箱がない場合も、次のコマンドで共通書式をPowerPointに反映する。`data-slide-shape="chevron"` の背景はPowerPointの矢羽図形に変換される。
 
 ```sh
 python3 SKILL_DIR/scripts/normalize_pptx.py --input WORK_DIR/raw.pptx --layout WORK_DIR/qa/layout.json --output WORK_DIR/editable.pptx
 ```
+
+フッター罫線・ロゴ・共通文言は親マスターに置く。表紙、本文、パンチラインの有無に応じて使用したレイアウトを作る。タイトルと副題・パンチラインはプレースホルダー、ページ番号は自動フィールドになる。本文は各スライドに保持し、HTMLとPPTXの文字を照合する。
 
 通常の箱は1図形＋内部テキスト、リストは1テキスト要素＋箇条書き段落になる。余白・揃え・行間も設定する。マークされていない矢羽や画像は触らない。出力先が存在する場合は停止する。ユーザーが上書きを許可した対象だけ`--overwrite`を使う。
 
 内容や幾何が曖昧な場合は誤ったオブジェクト削除を避けるため停止する。マーカーの範囲やHTMLを修正して再出力し、検査を無効化して通さない。補正後のPPTXが最終検証の対象となる。
 
 ## 最終PPTXの検証
+
+最終PPTXからPDFを書き出せる場合は、Popplerの `pdftotext` を使って描画後の文字も照合する。次はLibreOfficeの例。
+
+```sh
+soffice --headless --convert-to pdf --outdir WORK_DIR WORK_DIR/editable.pptx
+python3 SKILL_DIR/scripts/verify_text.py --layout WORK_DIR/qa/layout.json --pptx WORK_DIR/editable.pptx --pdf WORK_DIR/editable.pdf
+pdftoppm -png WORK_DIR/editable.pdf WORK_DIR/qa/pptx
+```
+
+文字照合は空白や改行を除き、正規化した各文字の出現回数をページ単位で比較する。`missing` と `extra` があれば該当ページの文字・フォント・抽出結果を調べる。文字の並び替え、画像やSVG内の文字、隠れた文字の判定には目視確認が必要。PowerPointでは「表示」→「スライド マスター」で共通部分とレイアウトを確認する。
 
 利用可能なPowerPoint描画環境、LibreOffice経由のPDF、またはプレゼンテーション描画ライブラリで全ページを画像化する。HTMLのスクリーンショットをPPTX検証の代わりにしない。SVGの矢羽・三角形・線が欠ける、折れ線が点からずれる等の差があれば、別の描画環境で原因を切り分ける。出力側の欠落ならネイティブ図形や線で置き換えて再検証する。描画器側の制約を含め、未解消の差がある出力を検証済みとして渡さない。
 

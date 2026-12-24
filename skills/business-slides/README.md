@@ -1,8 +1,8 @@
 # Business Slides
 
-骨子やメモと一緒に、読み手、伝えたいこと、希望の成果物を指定してください。
+普段のチャットでAIと資料の内容や説明の順序を決めてから、Business Slidesを呼び出します。会話で合意した骨子をそのまま指定するか、文章や箇条書きで渡してください。
 
-> 添付の企画メモをもとに、経営会議で判断してほしい点を整理し、3枚の構成案を作ってください。
+> $business-slides 先ほど決めた3枚の骨子を、順番と結論を保って16:9のPowerPointにしてください。2枚目は案ごとの費用と効果が対応するように図解してください。
 
 見せ方に希望があれば、[レイアウト見本](assets/gallery.html)の番号と、参考にしたい部分を伝えられます。見本にない構成も依頼できます。
 
@@ -20,6 +20,6 @@ npx puppeteer browsers install chrome
 npx skills add ./node_modules/dom-to-pptx --skill dom-to-pptx-skill
 ```
 
-図形・箇条書きの補正にはPython 3と `lxml` が必要です。Pythonの仮想環境で `python -m pip install lxml` を実行します。変換後はPowerPointやLibreOfficeで表示を確認できます。
+スライドマスターの設定や図形・箇条書きの補正にはPython 3と `lxml` が必要です。Pythonの仮想環境で `python -m pip install lxml` を実行します。変換後はPowerPointやLibreOfficeで表示を確認できます。出力したPDFの文字を原稿と照合する場合は、Popplerの `pdftotext` を使います。
 
 [OS別の導入手順と動作確認](https://github.com/shunsukeaihara/business-slides-skill#追加ツールの導入) · [変換と検証の手順](references/production.md)
